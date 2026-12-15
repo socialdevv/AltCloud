@@ -13,7 +13,9 @@
 | Audit retention, integrity, delivery and failure behavior | OPEN |
 | Identity provider precedence and SCIM profile | OPEN |
 | Authentication defaults and recovery | OPEN |
-| Module runtime, SDK, isolation and migrations | OPEN |
+| Concrete runtime, SDK, isolation and migration mechanics | OPEN |
+| Manifest schema, per-module cardinality, exact lifecycle transitions and policy composition | OPEN |
+| Package format, signing, trust, dependency resolution, rollout gates and recovery mechanics | OPEN |
 | Visual builder scope, workflows and integrations | OPEN |
 | Performance, availability, backup and compliance targets | OPEN |
 

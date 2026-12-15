@@ -9,3 +9,7 @@ Proposed stack (NOT ACCEPTED): React, TypeScript, Vite; Rust/Axum; PostgreSQL/SQ
 Deployment direction: Docker Compose primary; Kubernetes enterprise/later option, release scope open; native installation not planned as an officially supported 1.0 path. Application logic should not depend on containerization.
 
 See the ADR index for binding conceptual decisions.
+
+Module instances support organization and project scopes with definition-controlled cardinality (ADR-015). Each instance has independent configuration, data and authorization boundaries.
+
+Module governance, hybrid runtime and governed multi-version management are accepted in ADR-016–018. See module-engine.md for requirements and unresolved implementation details.

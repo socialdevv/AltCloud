@@ -1,0 +1,29 @@
+# Module Engine
+
+Read ADR-013 and ADR-015–018 for binding decisions.
+
+## Module Lifecycle Management & Governance
+
+Separate package installation, availability and instance activation. Organization administrators govern the registry, package review, approval, installation and availability. Authorized project administrators manage instances of approved modules. Trusted official distribution may bypass manual review, not security policy.
+
+Package lifecycle vocabulary: Imported, Pending Review, Approved, Installed, Deprecated, Blocked, Uninstalled. Instance vocabulary: Draft, Active, Maintenance, Disabled, Suspended, Archived, Deleted. Organization security suspension cannot be reversed by project administrators. Availability policies support Globally Available, Selected Projects, Approval Required, Organization Only, Restricted and Mandatory; mandatory instances cannot be independently disabled by project administrators. These are conceptual policies, not necessarily mutually exclusive enum values.
+
+Disable, suspend and uninstall retain data by default; archive allows controlled historical access subject to retention. Purge is a separate authorized, confirmed operation with dependency and retention checks. Audit all lifecycle changes. Exact state transitions, policy composition and deletion semantics remain open.
+
+## Hybrid Module Runtime & Capability-Based Security
+
+Support Native (official trusted implementation), Declarative (schema-driven builder without arbitrary user code) and Developer (custom code via SDK) modules as first-class modules. Isolate untrusted backend execution and frontend code. Concrete runtime technology remains open; WASM/Wasmtime, processes and containers are candidates, not decisions.
+
+Modules declare required and optional capabilities; administrators review grants and scope. On behalf of users, both user authorization and module capability checks must pass. Background automation uses separate limited system identities. Central gateway enforces scope, authorization and audit. External modules default to no direct primary database, server filesystem, other module secrets or arbitrary network access. Prevent privilege escalation and authorization bypass; enforce CPU, memory and execution limits. Organization administrators can block modules. Capability expansion on upgrade requires renewed approval. Exact SDK, capability vocabulary, sandbox and frontend isolation mechanisms remain open.
+
+## Governed Multi-Version Management
+
+Support parallel compatible module versions within one installation and independent instance version pinning. Design storage and migrations to avoid unsafe shared-schema assumptions. Use SemVer 2.0.0 for core, modules, SDK and public API contracts, including prereleases. Version numbers alone do not guarantee migration safety.
+
+Organization controls allowed update policies; projects select within those limits: Pinned, Manual, Auto Patch, Auto Minor, Latest Stable, Managed. Support release channels and maintenance windows. Capability expansion requires explicit approval regardless of policy. Organization may mandate security updates by deadline or block vulnerable versions; pins cannot override security policy.
+
+Dependency Engine handles required and optional dependencies, core/API compatibility, conflicts, cycles and installation/update ordering. Bind dependencies to specific instances where relevant. Dependencies never grant data access automatically. Missing optional dependencies disable associated features rather than the whole module.
+
+Update workflow: package integrity/provenance/authenticity verification, compatibility checks, capability diff, impact analysis, recovery point, migrations, health checks, activation or recovery. Audit each stage. Support staged rollout to pilot, extended and full cohorts, with ability to halt before further deployment. Recovery includes code/configuration rollback, data rollback where safe, forward recovery and emergency disable. Disclose migration reversibility and available recovery paths before updates; do not promise universal one-click rollback or lossless restoration of post-update writes.
+
+Exact resolver, storage isolation, migration transaction boundaries, signing/trust model, health gates, retention and recovery mechanics remain open. Governed multi-version management, dependency engine, staged rollout and controlled recovery are accepted 1.0 architectural requirements, not implemented features.

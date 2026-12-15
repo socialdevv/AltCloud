@@ -17,3 +17,11 @@ Accepted decisions are conceptual requirements, not evidence of implementation. 
 
 - [ADR-013: Minimal Core and First-Class Modules](0013-minimal-core-and-first-class-modules.md)
 - [ADR-014: Open Source Licensing Strategy](0014-open-source-licensing-strategy.md)
+
+- [ADR-015: Scope-Aware Multi-Instance Architecture](0015-scope-aware-multi-instance-architecture.md)
+
+- [ADR-016: Module Lifecycle Management & Governance](0016-module-lifecycle-and-governance.md)
+
+- [ADR-017: Hybrid Module Runtime & Capability-Based Security](0017-hybrid-module-runtime.md)
+
+- [ADR-018: Governed Multi-Version Management](0018-governed-multi-version-management.md)

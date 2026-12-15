@@ -1,5 +1,13 @@
 # Documentation changelog
 
+## 0.1.4 — 2026-12-15
+- Added ADR-016–018, Module Engine architecture and discovery handoff workflow.
+- Updated open decisions, agent instructions and project state.
+
+## 0.1.3 — 2026-12-15
+- Added ADR-015: scope-aware module instances.
+- Recorded the repository URL and updated project state.
+
 ## 0.1.2 — 2026-12-15
 - Added accepted ADR-014 and full Apache-2.0 license text.
 - Updated licensing references, open decisions and project state.
