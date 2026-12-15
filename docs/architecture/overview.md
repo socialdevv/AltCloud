@@ -1,0 +1,11 @@
+# Architecture overview
+
+One installation = one organization = one independent system. Multiple project workspaces share a common identity and core services, but maintain independent membership, configuration and data access boundaries.
+
+Core conceptual services: identity/authentication, authorization, audit, user lifecycle and synchronization. The Module Engine is mandatory core (ADR-013); all business features are first-class modules using common contracts. Detailed module runtime, storage, workflow and integration contracts remain future discovery areas.
+
+Proposed stack (NOT ACCEPTED): React, TypeScript, Vite; Rust/Axum; PostgreSQL/SQLx; REST/OpenAPI; WebSocket; Docker. No technology selection is final.
+
+Deployment direction: Docker Compose primary; Kubernetes enterprise/later option, release scope open; native installation not planned as an officially supported 1.0 path. Application logic should not depend on containerization.
+
+See the ADR index for binding conceptual decisions.

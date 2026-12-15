@@ -1,0 +1,20 @@
+# Open decisions register
+
+| Topic | Status |
+|---|---|
+| Project license | ACCEPTED — Apache-2.0 (ADR-014) |
+| Contribution governance, branding and third-party notices | OPEN |
+| Final stack and repository layout | OPEN |
+| Kubernetes release scope | OPEN |
+| Owner access in restricted projects and break-glass | OPEN |
+| Role catalog, hierarchy, skills and project groups | OPEN / partially accepted |
+| Delegation without operational access and revocation | OPEN |
+| Resource inheritance and move semantics | OPEN |
+| Audit retention, integrity, delivery and failure behavior | OPEN |
+| Identity provider precedence and SCIM profile | OPEN |
+| Authentication defaults and recovery | OPEN |
+| Module runtime, SDK, isolation and migrations | OPEN |
+| Visual builder scope, workflows and integrations | OPEN |
+| Performance, availability, backup and compliance targets | OPEN |
+
+Status vocabulary: ACCEPTED (binding conceptual decision), PROPOSED (not approved), OPEN (requires decision), DEFERRED (explicitly postponed). No implementation should silently resolve an open security decision.

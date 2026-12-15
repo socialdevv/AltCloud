@@ -1,0 +1,7 @@
+# Agent instructions
+
+Read the product scope, architecture overview, ADR index and open decisions before proposing changes. ACCEPTED requirements are binding; PROPOSED ideas are not approved; OPEN questions require a maintainer decision; DEFERRED items are not current scope. Do not start implementation without an explicit request. Do not choose a stack, license, protocol library or module runtime on the maintainer's behalf.
+
+Preserve single-organization, multi-project boundaries. Enforce authorization on the server for every resource operation, including lists, search, exports and background jobs. Default deny; respect explicit denies and security policies. Use central audit and identity contracts. Never log secrets. Do not invent Super Admin exceptions. Never silently weaken security or remove accepted features to simplify implementation.
+
+For changes, identify affected ADRs, document assumptions, propose tests for positive and negative cases, and flag unresolved decisions. Do not claim tests were run or features implemented unless verified. Keep documentation in English. Use fictional data in examples and demos.
