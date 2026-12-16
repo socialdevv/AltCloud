@@ -13,3 +13,5 @@ See the ADR index for binding conceptual decisions.
 Module instances support organization and project scopes with definition-controlled cardinality (ADR-015). Each instance has independent configuration, data and authorization boundaries.
 
 Module governance, hybrid runtime governed multi-version management and policy-based package trust are accepted in ADR-016–019. See module-engine.md for requirements and unresolved implementation details.
+
+Hybrid governed storage is accepted in ADR-020; physical storage and detailed data contracts remain open.

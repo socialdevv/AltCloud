@@ -1,6 +1,6 @@
 # Module Engine
 
-Read ADR-013 and ADR-015–019 for binding decisions.
+Read ADR-013 and ADR-015–020 for binding decisions.
 
 ## Module Lifecycle Management & Governance
 
@@ -31,3 +31,7 @@ Exact resolver, storage isolation, migration transaction boundaries, concrete si
 ## Policy-Based Package & Trust System
 
 See ADR-019 for binding package verification, organization trust policies, independent dependency verification, offline operation and audit requirements. Trust and approval do not grant runtime capabilities. Concrete package format, signing and revocation mechanics remain open.
+
+## Hybrid Governed Storage Architecture
+
+See ADR-020. Common Data Engine governance covers Managed Storage, Dedicated Storage and approved External Data Adapters. Each instance has an independent logical data boundary. Cross-module access uses versioned contracts, never unmediated storage access. Data lifecycle is independent of package lifecycle. Physical storage and detailed sharing mechanics remain open.

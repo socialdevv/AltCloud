@@ -1,5 +1,8 @@
 # Documentation changelog
 
+## 0.1.6 — 2026-12-16
+- Added accepted ADR-020; updated architecture, open decisions and discovery handoff.
+
 ## 0.1.5 — 2026-12-15
 - Added accepted ADR-019 and updated module architecture and discovery handoff.
 - Corrected stale README version and license status in requirements.

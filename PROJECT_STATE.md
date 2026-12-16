@@ -1,10 +1,10 @@
 # Project state
 
-Documentation version: 0.1.5. Product discovery only; implementation has not started.
+Documentation version: 0.1.6. Product discovery only; implementation has not started.
 
-Current phase: Discovery 03 — Module Engine. Question 1 accepted as ADR-013. Apache-2.0 accepted as ADR-014. Questions 2–5 accepted as ADR-015–018. Question 6 accepted as ADR-019. Resume at Discovery 03, question 7. Suggested next topic (not accepted): module data ownership, isolation and storage contracts.
+Current phase: Discovery 03 — Module Engine. Question 1 accepted as ADR-013. Apache-2.0 accepted as ADR-014. Questions 2–5 accepted as ADR-015–018. Question 6 accepted as ADR-019. Question 7 accepted as ADR-020. Resume at Discovery 03, question 8. Next topic requires maintainer confirmation; proposed topic: module communication and event contracts.
 
-Read README.md, AGENTS.md, docs/adr/README.md and docs/open-decisions.md before continuing. ADR-001 through ADR-019 are accepted conceptual decisions. Final stack, privileged access exceptions, detailed module execution and contribution governance remain open. Apache-2.0 license text is included.
+Read README.md, AGENTS.md, docs/adr/README.md and docs/open-decisions.md before continuing. ADR-001 through ADR-020 are accepted conceptual decisions. Final stack, privileged access exceptions, detailed module execution and contribution governance remain open. Apache-2.0 license text is included.
 
 Documentation workflow: update ADRs at acceptance, consolidate every 3–5 decisions and at discovery milestones; maintain this file and changelog. Repository should become the source of truth. No automatic background updates are implied.
 

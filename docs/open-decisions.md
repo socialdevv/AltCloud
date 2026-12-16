@@ -17,6 +17,9 @@
 | Manifest schema, per-module cardinality, exact lifecycle transitions and policy composition | OPEN |
 | Package and trust model | ACCEPTED — policy-based (ADR-019) |
 | Concrete package format, signing, key management, SBOM, revocation response, dependency resolution, rollout gates and recovery mechanics | OPEN |
+| Module data ownership, isolation and storage contracts | ACCEPTED — hybrid governed storage (ADR-020) |
+| Physical storage isolation, schema format, file storage, cross-module transactions, sharing rules and backup formats | OPEN |
+| Module communication and event contracts | OPEN |
 | Visual builder scope, workflows and integrations | OPEN |
 | Performance, availability, backup and compliance targets | OPEN |
 
