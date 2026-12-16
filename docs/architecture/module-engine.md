@@ -1,6 +1,6 @@
 # Module Engine
 
-Read ADR-013 and ADR-015–018 for binding decisions.
+Read ADR-013 and ADR-015–019 for binding decisions.
 
 ## Module Lifecycle Management & Governance
 
@@ -26,4 +26,8 @@ Dependency Engine handles required and optional dependencies, core/API compatibi
 
 Update workflow: package integrity/provenance/authenticity verification, compatibility checks, capability diff, impact analysis, recovery point, migrations, health checks, activation or recovery. Audit each stage. Support staged rollout to pilot, extended and full cohorts, with ability to halt before further deployment. Recovery includes code/configuration rollback, data rollback where safe, forward recovery and emergency disable. Disclose migration reversibility and available recovery paths before updates; do not promise universal one-click rollback or lossless restoration of post-update writes.
 
-Exact resolver, storage isolation, migration transaction boundaries, signing/trust model, health gates, retention and recovery mechanics remain open. Governed multi-version management, dependency engine, staged rollout and controlled recovery are accepted 1.0 architectural requirements, not implemented features.
+Exact resolver, storage isolation, migration transaction boundaries, concrete signing and trust mechanics, health gates, retention and recovery mechanics remain open. Governed multi-version management, dependency engine, staged rollout and controlled recovery are accepted 1.0 architectural requirements, not implemented features.
+
+## Policy-Based Package & Trust System
+
+See ADR-019 for binding package verification, organization trust policies, independent dependency verification, offline operation and audit requirements. Trust and approval do not grant runtime capabilities. Concrete package format, signing and revocation mechanics remain open.

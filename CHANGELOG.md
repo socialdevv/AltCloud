@@ -1,5 +1,9 @@
 # Documentation changelog
 
+## 0.1.5 — 2026-12-15
+- Added accepted ADR-019 and updated module architecture and discovery handoff.
+- Corrected stale README version and license status in requirements.
+
 ## 0.1.4 — 2026-12-15
 - Added ADR-016–018, Module Engine architecture and discovery handoff workflow.
 - Updated open decisions, agent instructions and project state.

@@ -25,3 +25,5 @@ Accepted decisions are conceptual requirements, not evidence of implementation. 
 - [ADR-017: Hybrid Module Runtime & Capability-Based Security](0017-hybrid-module-runtime.md)
 
 - [ADR-018: Governed Multi-Version Management](0018-governed-multi-version-management.md)
+
+- [ADR-019: Module Package, Provenance & Trust Model](0019-policy-based-package-and-trust.md)

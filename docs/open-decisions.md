@@ -15,7 +15,8 @@
 | Authentication defaults and recovery | OPEN |
 | Concrete runtime, SDK, isolation and migration mechanics | OPEN |
 | Manifest schema, per-module cardinality, exact lifecycle transitions and policy composition | OPEN |
-| Package format, signing, trust, dependency resolution, rollout gates and recovery mechanics | OPEN |
+| Package and trust model | ACCEPTED — policy-based (ADR-019) |
+| Concrete package format, signing, key management, SBOM, revocation response, dependency resolution, rollout gates and recovery mechanics | OPEN |
 | Visual builder scope, workflows and integrations | OPEN |
 | Performance, availability, backup and compliance targets | OPEN |
 
