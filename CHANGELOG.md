@@ -1,5 +1,9 @@
 # Documentation changelog
 
+## 0.1.8 — 2026-12-17
+- Added accepted ADR-022: policy-governed hierarchical configuration and secrets management.
+- Updated Module Engine, architecture overview, security principles, glossary, open decisions and discovery handoff.
+
 ## 0.1.7 — 2026-12-17
 - Added accepted ADR-021: hybrid governed module communication and event contracts.
 - Consolidated ADR-019–021 in the architecture and updated the open decisions register and discovery handoff.

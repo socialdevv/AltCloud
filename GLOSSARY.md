@@ -20,3 +20,10 @@
 - Event Bus: governed asynchronous publish/subscribe communication.
 - Idempotent processing: repeated handling of the same operation or event avoids unintended duplicate effects.
 - Correlation ID: identifier associating related operations; causation identifies the direct predecessor. Neither grants authority.
+
+- Configuration Engine: shared module configuration governance, validation, inheritance, effective settings and revision lifecycle (ADR-022).
+- Effective configuration: authorized resolved settings for an instance, subject to all current mandatory policies.
+- Configuration revision: attributable version of published settings, distinct from a module version and audit record.
+- Secrets Manager: central governance for protected credential storage, references, bindings, use, rotation and revocation.
+- Secret reference: non-secret identifier for a protected credential; possession alone does not grant access.
+- Secret binding: authorized association between a credential and an operation or integration in its allowed scope.

@@ -1,6 +1,6 @@
 # Module Engine
 
-Read ADR-013 and ADR-015–021 for binding decisions.
+Read ADR-013 and ADR-015–022 for binding decisions.
 
 ## Module Lifecycle Management & Governance
 
@@ -43,3 +43,11 @@ ADR-021 establishes the Module Communication Layer: Service Gateway for queries 
 Apply publication/subscription capabilities, user or limited system identities, current permissions, resource and project boundaries, explicit denies, and lifecycle policies when calling, registering, delivering, retrying or replaying. Platform-verified sender/scope metadata and correlation/causation information do not confer authority. Minimize payloads, authorize subsequent consumer operations, and keep business events separate from mandatory central audit.
 
 Design reliable significant business events for at-least-once delivery and idempotent processing, consistency and recovery, bounded retries, protected failure diagnostics and authorized replay. Prevent event storms and uncontrolled recursion. Exact schemas, broker, protocols, ordering, event class guarantees, retention, retry/backoff, consistency mechanics and deployment topology remain open. No universal exactly-once guarantee or event sourcing requirement is implied.
+
+## Policy-Governed Hierarchical Configuration & Secrets Management
+
+ADR-022 establishes shared Configuration Engine contracts: versioned module definition defaults, organization, applicable project and instance settings; field-level scope, override and validation rules; permission-filtered effective values and sources. Separate user preferences and infrastructure configuration from security policies and shared business settings. Locked settings and restrictive overrides cannot weaken mandatory policies. Generated forms and custom settings interfaces use the same server-side contracts.
+
+Validate drafts, analyze impact across instances, publish or schedule changes in accordance with application requirements, record attributable revisions, and restore only through new compatible, authorized revisions. Enforce mandatory policies regardless of stale or conflicting stored values. Migrate each instance's configuration independently and require unresolved mandatory settings or expanded capabilities to be addressed before activation. Govern configuration templates and import/export, revalidate in the target scope and exclude secret values from ordinary exports.
+
+A central Secrets Manager provides protected encrypted-at-rest built-in storage and architectural support for approved external provider adapters. Use credential references rather than storing values in module settings; a reference never grants access. Separate metadata, binding, use and lifecycle permissions. Prefer trusted adapter-mediated use without raw disclosure; evaluate identity, capability, binding, scope, current lifecycle and secret status, explicit denies, approved destination and operation. Support controlled rotation, revocation, dependency analysis and safe provider failure. Audit without secret values; exclude raw values from ordinary settings, packages, exports, events, revisions and diagnostics. Exact schema, policy composition, encryption/key management, recovery, privilege exceptions, provider selection, rotation and implementation mechanics remain open.

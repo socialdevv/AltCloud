@@ -21,7 +21,10 @@
 | Physical storage isolation, schema format, file storage, cross-module transactions, sharing rules and backup formats | OPEN |
 | Module communication and event contracts | ACCEPTED — hybrid governed communication (ADR-021) |
 | Concrete communication protocols, broker, event schemas, ordering, delivery guarantees per class, retention, replay, retries, version adapters, consistency and cross-module transactions | OPEN |
-| Module configuration, settings and secrets governance | OPEN — proposed next discovery topic |
+| Module configuration, settings and secrets governance | ACCEPTED — policy-governed hierarchy and central secrets management (ADR-022) |
+| Configuration schema, merge and policy composition, conflict handling, apply modes, revision retention, concurrency and detailed migration/approval mechanics | OPEN |
+| Secrets storage, encryption, key management, protected backup/recovery, privileged access, rotation automation and external provider selection/1.0 coverage | OPEN |
+| Module UI integration, navigation and extension points | OPEN — proposed next discovery topic |
 | Discovery documentation collaboration workflow | ACCEPTED — direct commits to main after decision approval; editorial corrections permitted (see discovery-workflow.md) |
 | Visual builder scope, workflows and integrations | OPEN |
 | Performance, availability, backup and compliance targets | OPEN |

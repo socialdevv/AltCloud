@@ -17,3 +17,5 @@ Module governance, hybrid runtime, governed multi-version management and policy-
 Hybrid governed storage is accepted in ADR-020; physical storage and detailed data contracts remain open.
 
 Hybrid governed communication is accepted in ADR-021: controlled queries and commands, asynchronous events, versioned contracts and authorization-aware instance routing. Logical components do not mandate a broker, microservices or event sourcing.
+
+Policy-governed hierarchical configuration and secrets management are accepted in ADR-022: common configuration schemas and governance, scope-aware effective settings and revisions, generated/custom configuration UI, protected credential references and authorized secret use. Concrete schema, cryptography, providers and deployment mechanisms remain open.

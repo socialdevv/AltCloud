@@ -31,3 +31,5 @@ Accepted decisions are conceptual requirements, not evidence of implementation. 
 - [ADR-020: Module Data Ownership, Isolation & Storage Contracts](0020-hybrid-governed-storage.md)
 
 - [ADR-021: Module Communication & Event Contracts](0021-hybrid-governed-communication.md)
+
+- [ADR-022: Module Configuration, Settings & Secrets Governance](0022-policy-governed-configuration-and-secrets.md)
