@@ -1,6 +1,6 @@
 # Module Engine
 
-Read ADR-013 and ADR-015–020 for binding decisions.
+Read ADR-013 and ADR-015–021 for binding decisions.
 
 ## Module Lifecycle Management & Governance
 
@@ -35,3 +35,11 @@ See ADR-019 for binding package verification, organization trust policies, indep
 ## Hybrid Governed Storage Architecture
 
 See ADR-020. Common Data Engine governance covers Managed Storage, Dedicated Storage and approved External Data Adapters. Each instance has an independent logical data boundary. Cross-module access uses versioned contracts, never unmediated storage access. Data lifecycle is independent of package lifecycle. Physical storage and detailed sharing mechanics remain open.
+
+## Hybrid Governed Communication Architecture
+
+ADR-021 establishes the Module Communication Layer: Service Gateway for queries and commands, Event Bus for publish/subscribe, and a permission-filtered Contract Registry with independently versioned contracts. Resolve compatible contracts and authorized instance bindings without automatic data access grants.
+
+Apply publication/subscription capabilities, user or limited system identities, current permissions, resource and project boundaries, explicit denies, and lifecycle policies when calling, registering, delivering, retrying or replaying. Platform-verified sender/scope metadata and correlation/causation information do not confer authority. Minimize payloads, authorize subsequent consumer operations, and keep business events separate from mandatory central audit.
+
+Design reliable significant business events for at-least-once delivery and idempotent processing, consistency and recovery, bounded retries, protected failure diagnostics and authorized replay. Prevent event storms and uncontrolled recursion. Exact schemas, broker, protocols, ordering, event class guarantees, retention, retry/backoff, consistency mechanics and deployment topology remain open. No universal exactly-once guarantee or event sourcing requirement is implied.

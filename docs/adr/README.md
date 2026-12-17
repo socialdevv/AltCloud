@@ -29,3 +29,5 @@ Accepted decisions are conceptual requirements, not evidence of implementation. 
 - [ADR-019: Module Package, Provenance & Trust Model](0019-policy-based-package-and-trust.md)
 
 - [ADR-020: Module Data Ownership, Isolation & Storage Contracts](0020-hybrid-governed-storage.md)
+
+- [ADR-021: Module Communication & Event Contracts](0021-hybrid-governed-communication.md)

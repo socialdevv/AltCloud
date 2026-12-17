@@ -19,7 +19,10 @@
 | Concrete package format, signing, key management, SBOM, revocation response, dependency resolution, rollout gates and recovery mechanics | OPEN |
 | Module data ownership, isolation and storage contracts | ACCEPTED — hybrid governed storage (ADR-020) |
 | Physical storage isolation, schema format, file storage, cross-module transactions, sharing rules and backup formats | OPEN |
-| Module communication and event contracts | OPEN |
+| Module communication and event contracts | ACCEPTED — hybrid governed communication (ADR-021) |
+| Concrete communication protocols, broker, event schemas, ordering, delivery guarantees per class, retention, replay, retries, version adapters, consistency and cross-module transactions | OPEN |
+| Module configuration, settings and secrets governance | OPEN — proposed next discovery topic |
+| Discovery documentation collaboration workflow | ACCEPTED — direct commits to main after decision approval; editorial corrections permitted (see discovery-workflow.md) |
 | Visual builder scope, workflows and integrations | OPEN |
 | Performance, availability, backup and compliance targets | OPEN |
 

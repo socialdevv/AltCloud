@@ -7,3 +7,5 @@ Preserve single-organization, multi-project boundaries. Enforce authorization on
 For changes, identify affected ADRs, document assumptions, propose tests for positive and negative cases, and flag unresolved decisions. Do not claim tests were run or features implemented unless verified. Keep documentation in English. Use fictional data in examples and demos.
 
 For discovery conversations, follow docs/discovery-workflow.md. Continue from PROJECT_STATE.md; do not reopen accepted decisions without a concrete reason or maintainer request.
+
+Repository collaboration: follow the maintainer-approved policy in docs/discovery-workflow.md. Read current main before edits; commit approved documentation directly to main without separate commit approval. Non-substantive editorial corrections are permitted. Verify the commit and report its link. Do not extend this permission to implementation or destructive operations.

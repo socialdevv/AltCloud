@@ -1,5 +1,10 @@
 # Documentation changelog
 
+## 0.1.7 — 2026-12-17
+- Added accepted ADR-021: hybrid governed module communication and event contracts.
+- Consolidated ADR-019–021 in the architecture and updated the open decisions register and discovery handoff.
+- Recorded the maintainer-approved GitHub documentation workflow: direct commits to main after decision approval and independent non-substantive editorial corrections.
+
 ## 0.1.6 — 2026-12-16
 - Added accepted ADR-020; updated architecture, open decisions and discovery handoff.
 
