@@ -2,7 +2,7 @@
 
 Self-hosted, open-source intranet and enterprise operations platform.
 
-**Status:** Product discovery; no production implementation is claimed. Documentation baseline 0.1.8.
+**Status:** Product discovery; no production implementation is claimed. Documentation baseline 0.1.9.
 
 One installation serves one organization with independent project workspaces, shared identity, granular authorization, centralized auditing and extensible modules.
 

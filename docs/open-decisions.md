@@ -24,7 +24,9 @@
 | Module configuration, settings and secrets governance | ACCEPTED — policy-governed hierarchy and central secrets management (ADR-022) |
 | Configuration schema, merge and policy composition, conflict handling, apply modes, revision retention, concurrency and detailed migration/approval mechanics | OPEN |
 | Secrets storage, encryption, key management, protected backup/recovery, privileged access, rotation automation and external provider selection/1.0 coverage | OPEN |
-| Module UI integration, navigation and extension points | OPEN — proposed next discovery topic |
+| Module UI integration, navigation and extension points | ACCEPTED — hybrid governed UI architecture (ADR-023) |
+| Frontend stack, isolation, bridge/SDK, declarative UI schema and manifest, route format, extension contract schema and composition, lifecycle/view refresh and caching, design system, accessibility, localization and detailed shell surfaces | OPEN |
+| Module observability, diagnostics and operational health | OPEN — proposed next discovery topic |
 | Discovery documentation collaboration workflow | ACCEPTED — direct commits to main after decision approval; editorial corrections permitted (see discovery-workflow.md) |
 | Visual builder scope, workflows and integrations | OPEN |
 | Performance, availability, backup and compliance targets | OPEN |

@@ -33,3 +33,5 @@ Accepted decisions are conceptual requirements, not evidence of implementation. 
 - [ADR-021: Module Communication & Event Contracts](0021-hybrid-governed-communication.md)
 
 - [ADR-022: Module Configuration, Settings & Secrets Governance](0022-policy-governed-configuration-and-secrets.md)
+
+- [ADR-023: Module UI Integration, Navigation & Extension Points](0023-hybrid-governed-ui-architecture.md)

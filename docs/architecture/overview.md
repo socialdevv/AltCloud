@@ -19,3 +19,5 @@ Hybrid governed storage is accepted in ADR-020; physical storage and detailed da
 Hybrid governed communication is accepted in ADR-021: controlled queries and commands, asynchronous events, versioned contracts and authorization-aware instance routing. Logical components do not mandate a broker, microservices or event sourcing.
 
 Policy-governed hierarchical configuration and secrets management are accepted in ADR-022: common configuration schemas and governance, scope-aware effective settings and revisions, generated/custom configuration UI, protected credential references and authorized secret use. Concrete schema, cryptography, providers and deployment mechanisms remain open.
+
+Hybrid governed UI architecture is accepted in ADR-023: platform-owned Application Shell, Module UI Registry, centrally resolved instance-aware navigation, declarative and governed custom UI, and versioned, explicitly declared extension points with authorized bindings. UI visibility is not authorization; server-side resource checks, isolation and lifecycle restrictions remain mandatory. Exact frontend architecture, routing, schemas, isolation technology and design system remain open.

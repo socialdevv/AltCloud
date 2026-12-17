@@ -27,3 +27,11 @@
 - Secrets Manager: central governance for protected credential storage, references, bindings, use, rotation and revocation.
 - Secret reference: non-secret identifier for a protected credential; possession alone does not grant access.
 - Secret binding: authorized association between a credential and an operation or integration in its allowed scope.
+
+- Application Shell: platform-owned UI for shared navigation, context, session, trusted system surfaces and module view hosting (ADR-023).
+- Module UI Registry: central registry of validated, versioned UI contribution contracts, resolved under instance, scope, lifecycle and authorization rules.
+- UI Integration Layer: governed boundary that resolves and presents permitted module UI contributions and mediates custom UI interaction.
+- Declarative UI: platform-rendered interface described through validated schemas without arbitrary user code.
+- Custom UI: module-supplied interface subject to shared contracts and required isolation of untrusted code.
+- UI contribution: declared module page, navigation item, widget, action, detail panel/tab or settings section.
+- Extension point: explicitly declared, versioned host UI contract for compatible, authorized contributions.

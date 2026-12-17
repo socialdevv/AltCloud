@@ -1,5 +1,9 @@
 # Documentation changelog
 
+## 0.1.9 — 2026-12-18
+- Added accepted ADR-023: hybrid governed module UI architecture, instance-aware navigation, versioned UI contracts and controlled extension points.
+- Updated Module Engine, project model, architecture overview, security principles, glossary, open decisions and discovery handoff. No implementation started.
+
 ## 0.1.8 — 2026-12-17
 - Added accepted ADR-022: policy-governed hierarchical configuration and secrets management.
 - Updated Module Engine, architecture overview, security principles, glossary, open decisions and discovery handoff.

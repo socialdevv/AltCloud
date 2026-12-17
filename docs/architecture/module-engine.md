@@ -1,6 +1,6 @@
 # Module Engine
 
-Read ADR-013 and ADR-015–022 for binding decisions.
+Read ADR-013 and ADR-015–023 for binding decisions.
 
 ## Module Lifecycle Management & Governance
 
@@ -51,3 +51,11 @@ ADR-022 establishes shared Configuration Engine contracts: versioned module defi
 Validate drafts, analyze impact across instances, publish or schedule changes in accordance with application requirements, record attributable revisions, and restore only through new compatible, authorized revisions. Enforce mandatory policies regardless of stale or conflicting stored values. Migrate each instance's configuration independently and require unresolved mandatory settings or expanded capabilities to be addressed before activation. Govern configuration templates and import/export, revalidate in the target scope and exclude secret values from ordinary exports.
 
 A central Secrets Manager provides protected encrypted-at-rest built-in storage and architectural support for approved external provider adapters. Use credential references rather than storing values in module settings; a reference never grants access. Separate metadata, binding, use and lifecycle permissions. Prefer trusted adapter-mediated use without raw disclosure; evaluate identity, capability, binding, scope, current lifecycle and secret status, explicit denies, approved destination and operation. Support controlled rotation, revocation, dependency analysis and safe provider failure. Audit without secret values; exclude raw values from ordinary settings, packages, exports, events, revisions and diagnostics. Exact schema, policy composition, encryption/key management, recovery, privilege exceptions, provider selection, rotation and implementation mechanics remain open.
+
+## Hybrid Governed UI Architecture
+
+ADR-023 establishes a platform-owned Application Shell, central Module UI Registry and UI Integration Layer. Support declarative platform-rendered UI and governed Custom UI, including their combination within a module. Validate declarations without execution during verification; isolate untrusted frontend code under ADR-017. Use shared, versioned integration contracts and controlled UI operations; modules cannot take over or impersonate trusted shell UI or directly access credentials or other modules' internal data and interfaces.
+
+Resolve navigation and direct routes to eligible, scoped, compatible module instances and views, subject to current policies and authorization. Filter discoverable metadata and protect context changes. Independent names, icons and menu positions are presentation, not security controls. Authorize resource operations separately on the server.
+
+Support pages, navigation items, dashboard widgets, contextual actions, detail panels/tabs and settings sections through declared contracts. A host explicitly declares versioned extension points; compatible contributions require governed instance bindings, current discovery/action permissions, capabilities, scope and lifecycle eligibility. Pass minimal permitted context. UI contributions do not grant data access or bypass ADR-020/021/022. Missing optional contributions or isolated UI failures should leave the host and unaffected modules usable. Disabled or suspended instances do not expose ordinary operational views or active extensions; archived access remains governed. Use common UI standards, protect diagnostic details and follow mandatory audit. Exact frontend framework, isolation, schemas, routing, slot composition, caching, design system and global surface mechanics remain open.
