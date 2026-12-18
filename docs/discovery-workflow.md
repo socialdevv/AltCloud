@@ -6,7 +6,21 @@ Work through one architectural question at a time. Explain tradeoffs, typically 
 
 Consolidate documentation every 3–5 accepted decisions and at discovery milestones; update ADR index, project state, open decisions and changelog. Keep prior decisions intact unless explicitly superseded. The GitHub repository is the source of truth. At a new chat, read the current main branch (starting with PROJECT_STATE.md, AGENTS.md, the workflow, ADR index and open decisions), then resume at the stated question. Use an archive only as a fallback if the repository cannot be read; flag its version and possible staleness. If information is missing, flag the gap instead of inventing a decision.
 
-Suggested next question: Discovery 03 question 11 — module observability, diagnostics and operational health (requires maintainer confirmation). This topic is a proposed continuation, not a decision. Exact prior conversational wording and examples are not guaranteed to be preserved by this documentation.
+## Next conversation handoff
+
+Documentation baseline v0.1.10 records accepted ADR-001–024. Discovery 03 questions 1–11 are resolved conceptually; Apache-2.0 is ADR-014. No implementation has started. Read the current main branch rather than relying on these version numbers if the repository has advanced.
+
+Suggested next question: **Discovery 03 question 12 — Module Developer Experience, SDK & Testing Contracts** (potential ADR-025; requires maintainer confirmation). This is a proposed topic, not an accepted decision.
+
+Proposed scope to discuss one architectural question at a time:
+- What shared SDK and developer-facing contracts should expose to Native, Declarative and Developer modules, and how should compatibility and capability restrictions be represented?
+- How should developers create, validate, test, debug and package modules safely, using isolated non-production environments and representative fictional fixtures rather than access to live business data?
+- How should local development, contract and compatibility testing, permission/scope negative tests, lifecycle and migration checks, UI integration and telemetry diagnostics relate to the established package review and release process?
+- What minimum developer workflow belongs in 1.0, and what tooling or automation should be deferred? Exact SDK language, CLI, runtime, test frameworks, package formats and implementation details remain open.
+
+After this question, review the remaining Module Engine open decisions with the maintainer before declaring Discovery 03 complete. The roadmap's subsequent areas include Visual Module Builder, Integration Hub, workflows/automation, then detailed data/API/frontend/infrastructure/security specifications. Their scope, order within phases and decisions require separate confirmation. Do not invent ADRs or close questions in advance.
+
+New-chat checklist: read PROJECT_STATE.md, AGENTS.md, this workflow, ADR index and open decisions; identify the current question and relevant ADRs, then resume with the same Polish, practical, illustrated and decision-driven style. Use English for repository documentation. Exact previous conversation wording and prototype examples are not guaranteed to be preserved; approved ADRs are authoritative.
 
 ## Repository collaboration policy
 

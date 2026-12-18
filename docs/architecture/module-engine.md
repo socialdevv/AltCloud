@@ -1,6 +1,6 @@
 # Module Engine
 
-Read ADR-013 and ADR-015–023 for binding decisions.
+Read ADR-013 and ADR-015–024 for binding decisions.
 
 ## Module Lifecycle Management & Governance
 
@@ -59,3 +59,11 @@ ADR-023 establishes a platform-owned Application Shell, central Module UI Regist
 Resolve navigation and direct routes to eligible, scoped, compatible module instances and views, subject to current policies and authorization. Filter discoverable metadata and protect context changes. Independent names, icons and menu positions are presentation, not security controls. Authorize resource operations separately on the server.
 
 Support pages, navigation items, dashboard widgets, contextual actions, detail panels/tabs and settings sections through declared contracts. A host explicitly declares versioned extension points; compatible contributions require governed instance bindings, current discovery/action permissions, capabilities, scope and lifecycle eligibility. Pass minimal permitted context. UI contributions do not grant data access or bypass ADR-020/021/022. Missing optional contributions or isolated UI failures should leave the host and unaffected modules usable. Disabled or suspended instances do not expose ordinary operational views or active extensions; archived access remains governed. Use common UI standards, protect diagnostic details and follow mandatory audit. Exact frontend framework, isolation, schemas, routing, slot composition, caching, design system and global surface mechanics remain open.
+
+## Hybrid Governed Observability
+
+ADR-024 establishes a common Observability Engine and local Operational Center for Native, Declarative and Developer modules, with shared, governed telemetry and health contracts. Provide metrics, diagnostic logs, correlated operation traces, health checks, alerts and authorized operational diagnostics, with optional external monitoring integrations. The local baseline works without mandatory internet access or external telemetry.
+
+Separate administrative lifecycle from technical health; distinguish healthy/degraded/unhealthy, insufficient or stale evidence, and situations where ordinary operation is not expected. Exact status vocabulary and aggregation are open. Prefer platform-verified observations, validate module-reported data, bind telemetry to verified source, scope, instance and version, and assess required/optional dependency impact using actual instance bindings. Health checks are bounded and non-disruptive; loss of monitoring does not establish health or waive security/rollout checks. Distinguish shared resource measurements from attributable usage; protect against telemetry overload with bounded rates, cardinality, storage and diagnostic execution. Indicate gaps and throttling to authorized operators.
+
+Support governed organization/project alert rules, grouping, acknowledgment and resolution, with policy-constrained maintenance handling. Diagnostic read, operational action and export permissions are distinct. Only supported, authorized runtime actions are available; recheck current scope, capabilities, lifecycle and authorization for diagnostics, retry, reload/restart or recovery. No automatic authority, universal restart, rollback or repair guarantee. Use sanitized, reviewable support exports, no secret values or unnecessary data, and no automatic external sharing. Protect queries, discovery, dependency graphs, aggregates, traces, notifications and exports under central authorization. Mandatory auditing is independent of diagnostic sampling, retention and failures (ADR-009). Exact telemetry technology, schemas, health gates, alert and incident mechanics, retention, recovery and detailed UI remain open.

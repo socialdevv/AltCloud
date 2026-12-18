@@ -1,5 +1,10 @@
 # Documentation changelog
 
+## 0.1.10 — 2026-12-18
+- Added accepted ADR-024: hybrid governed observability, instance health, protected telemetry, diagnostics and alerts, controlled operational actions and optional external monitoring.
+- Consolidated ADR-022–024 in the Module Engine architecture, overview and security principles; updated audit separation, glossary, index, open decisions and roadmap.
+- Prepared the new-conversation handoff and proposed Discovery 03 question 12: Module Developer Experience, SDK & Testing Contracts. No implementation started.
+
 ## 0.1.9 — 2026-12-18
 - Added accepted ADR-023: hybrid governed module UI architecture, instance-aware navigation, versioned UI contracts and controlled extension points.
 - Updated Module Engine, project model, architecture overview, security principles, glossary, open decisions and discovery handoff. No implementation started.

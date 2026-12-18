@@ -35,3 +35,10 @@
 - Custom UI: module-supplied interface subject to shared contracts and required isolation of untrusted code.
 - UI contribution: declared module page, navigation item, widget, action, detail panel/tab or settings section.
 - Extension point: explicitly declared, versioned host UI contract for compatible, authorized contributions.
+
+- Observability Engine: common governance for module health, metrics, diagnostic logs, traces and alerts (ADR-024).
+- Operational Center: built-in, permission-filtered view of local operational health, diagnostics, incidents and supported actions.
+- Health status: observed technical condition, distinct from administrative lifecycle state; freshness and uncertainty matter.
+- Telemetry: operational measurements and diagnostic signals, separate from mandatory audit records.
+- Operation trace: correlated observations of synchronous or asynchronous work across permitted components; correlation does not establish authority or necessarily causation.
+- Support bundle: authorized, minimized and sanitized diagnostic export for troubleshooting.

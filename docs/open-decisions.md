@@ -26,7 +26,9 @@
 | Secrets storage, encryption, key management, protected backup/recovery, privileged access, rotation automation and external provider selection/1.0 coverage | OPEN |
 | Module UI integration, navigation and extension points | ACCEPTED — hybrid governed UI architecture (ADR-023) |
 | Frontend stack, isolation, bridge/SDK, declarative UI schema and manifest, route format, extension contract schema and composition, lifecycle/view refresh and caching, design system, accessibility, localization and detailed shell surfaces | OPEN |
-| Module observability, diagnostics and operational health | OPEN — proposed next discovery topic |
+| Module observability, diagnostics and operational health | ACCEPTED — hybrid governed observability (ADR-024) |
+| Telemetry contracts/backends, instrumentation and attribution, health states and gates, retention/sampling, quotas, alert/incident policies, external integrations, support bundle mechanics, recovery and operational UI | OPEN |
+| Module Developer Experience, SDK & Testing Contracts (potential ADR-025) | OPEN — proposed next discovery topic; developer workflow, test environments/contracts, tooling and 1.0 scope |
 | Discovery documentation collaboration workflow | ACCEPTED — direct commits to main after decision approval; editorial corrections permitted (see discovery-workflow.md) |
 | Visual builder scope, workflows and integrations | OPEN |
 | Performance, availability, backup and compliance targets | OPEN |
