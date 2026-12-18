@@ -1,6 +1,6 @@
 # Module Engine
 
-Read ADR-013 and ADR-015–024 for binding decisions.
+Read ADR-013 and ADR-015–025 for binding decisions.
 
 ## Module Lifecycle Management & Governance
 
@@ -67,3 +67,11 @@ ADR-024 establishes a common Observability Engine and local Operational Center f
 Separate administrative lifecycle from technical health; distinguish healthy/degraded/unhealthy, insufficient or stale evidence, and situations where ordinary operation is not expected. Exact status vocabulary and aggregation are open. Prefer platform-verified observations, validate module-reported data, bind telemetry to verified source, scope, instance and version, and assess required/optional dependency impact using actual instance bindings. Health checks are bounded and non-disruptive; loss of monitoring does not establish health or waive security/rollout checks. Distinguish shared resource measurements from attributable usage; protect against telemetry overload with bounded rates, cardinality, storage and diagnostic execution. Indicate gaps and throttling to authorized operators.
 
 Support governed organization/project alert rules, grouping, acknowledgment and resolution, with policy-constrained maintenance handling. Diagnostic read, operational action and export permissions are distinct. Only supported, authorized runtime actions are available; recheck current scope, capabilities, lifecycle and authorization for diagnostics, retry, reload/restart or recovery. No automatic authority, universal restart, rollback or repair guarantee. Use sanitized, reviewable support exports, no secret values or unnecessary data, and no automatic external sharing. Protect queries, discovery, dependency graphs, aggregates, traces, notifications and exports under central authorization. Mandatory auditing is independent of diagnostic sampling, retention and failures (ADR-009). Exact telemetry technology, schemas, health gates, alert and incident mechanics, retention, recovery and detailed UI remain open.
+
+## Hybrid Governed Developer Experience & SDK Architecture
+
+ADR-025 establishes official versioned SDK/public contracts, developer documentation and examples, basic CLI, isolated local development with repeatable fictional fixtures and simulated integrations, validation, testing, diagnostics, building and packaging for the conceptual 1.0 baseline. Adapt tooling to Native, Declarative and Developer modules while preserving common foundational contracts. Support compatible external editors, test frameworks and CI/CD; no mandatory hosted service or custom IDE. The baseline local workflow works offline once dependencies are locally available.
+
+Use SemVer under ADR-018; document compatibility, deprecation and breaking changes. Test declared Core, SDK, module and public contract versions, instance bindings, scope/capability and authorization failures, lifecycle/migrations, integrations, UI and observability. Separate simulated tests from checks against actual governed mechanisms; mocks cannot prove security enforcement. Test environments must not require live production data or secrets, and development mode cannot bypass production policy.
+
+Developer-side validation and test reports inform but never replace package trust, independent dependency verification, organization approval, runtime authorization or rollout governance. Do not execute code or migrations during import/package verification; execution tests are separate and isolated. The complete custom IDE, hosted development/CI, broad editor and SDK-language coverage, advanced remote production debugging and complex certification are deferred; public marketplace remains unapproved. Exact SDK language, CLI, runtime, schemas, frameworks, support policies, test artifacts and release gates remain open.

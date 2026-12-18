@@ -1,5 +1,10 @@
 # Documentation changelog
 
+## 0.1.11 — 2026-12-18
+- Added accepted ADR-025: hybrid governed developer experience and SDK architecture, isolated local development, testing contracts, compatibility and conceptual 1.0 tooling baseline.
+- Updated Module Engine, architecture overview, product scope, security principles, glossary, ADR index, roadmap and open decisions.
+- Updated discovery handoff to review remaining Module Engine questions before any phase completion. No implementation started.
+
 ## 0.1.10 — 2026-12-18
 - Added accepted ADR-024: hybrid governed observability, instance health, protected telemetry, diagnostics and alerts, controlled operational actions and optional external monitoring.
 - Consolidated ADR-022–024 in the Module Engine architecture, overview and security principles; updated audit separation, glossary, index, open decisions and roadmap.

@@ -42,3 +42,10 @@
 - Telemetry: operational measurements and diagnostic signals, separate from mandatory audit records.
 - Operation trace: correlated observations of synchronous or asynchronous work across permitted components; correlation does not establish authority or necessarily causation.
 - Support bundle: authorized, minimized and sanitized diagnostic export for troubleshooting.
+
+- Developer SDK: official versioned developer-facing integration contracts and tooling for applicable module types (ADR-025).
+- Development environment: isolated, non-production environment for developing and testing modules.
+- Fixture: repeatable, fictional test data or state used in a test scenario.
+- Test harness: shared tooling for exercising module contracts and compatibility, distinguishing simulation from actual governed runtime tests.
+- Compatibility report: test observations for declared Core, SDK, module or public-contract versions; not a trust or authorization grant.
+- Release readiness: developer-side validation/test evidence for governed review, distinct from approval, package trust and runtime authorization.

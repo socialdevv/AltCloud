@@ -16,4 +16,4 @@ Planned 1.0 modules (depth and acceptance criteria remain OPEN):
 | Asset Management | Asset tracking |
 | Visual Module Builder | No-code custom modules |
 
-Integration Hub with adapters and custom integrations is a product requirement. Developer SDK and advanced automation are intended directions; precise 1.0 scope is open. Do not interpret the module list as detailed functional specifications.
+Integration Hub with adapters and custom integrations is a product requirement. ADR-025 establishes the conceptual 1.0 developer SDK and tooling baseline; concrete tooling specifications remain open. Advanced automation remains an intended direction with precise 1.0 scope open. Do not interpret the module list as detailed functional specifications.

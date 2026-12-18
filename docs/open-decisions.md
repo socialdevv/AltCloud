@@ -28,7 +28,9 @@
 | Frontend stack, isolation, bridge/SDK, declarative UI schema and manifest, route format, extension contract schema and composition, lifecycle/view refresh and caching, design system, accessibility, localization and detailed shell surfaces | OPEN |
 | Module observability, diagnostics and operational health | ACCEPTED — hybrid governed observability (ADR-024) |
 | Telemetry contracts/backends, instrumentation and attribution, health states and gates, retention/sampling, quotas, alert/incident policies, external integrations, support bundle mechanics, recovery and operational UI | OPEN |
-| Module Developer Experience, SDK & Testing Contracts (potential ADR-025) | OPEN — proposed next discovery topic; developer workflow, test environments/contracts, tooling and 1.0 scope |
+| Module Developer Experience, SDK & Testing Contracts | ACCEPTED — hybrid governed developer experience and SDK architecture (ADR-025); conceptual 1.0 tooling baseline |
+| SDK language(s), API/package layout, CLI, local development/runtime isolation, test frameworks and fixtures, compatibility/support/deprecation policies, report schemas, CI integration, required release gates and evidence | OPEN |
+| Discovery 03 remaining-decision review and phase completion | OPEN — review with maintainer; no additional ADR or phase transition assumed |
 | Discovery documentation collaboration workflow | ACCEPTED — direct commits to main after decision approval; editorial corrections permitted (see discovery-workflow.md) |
 | Visual builder scope, workflows and integrations | OPEN |
 | Performance, availability, backup and compliance targets | OPEN |

@@ -8,17 +8,13 @@ Consolidate documentation every 3–5 accepted decisions and at discovery milest
 
 ## Next conversation handoff
 
-Documentation baseline v0.1.10 records accepted ADR-001–024. Discovery 03 questions 1–11 are resolved conceptually; Apache-2.0 is ADR-014. No implementation has started. Read the current main branch rather than relying on these version numbers if the repository has advanced.
+Documentation baseline v0.1.11 records accepted ADR-001–025. Discovery 03 questions 1–12 are resolved conceptually; Apache-2.0 is ADR-014. Question 12 accepted Option C: Hybrid Governed Developer Experience & SDK Architecture. No implementation has started. Read the current main branch rather than relying on these version numbers if the repository has advanced.
 
-Suggested next question: **Discovery 03 question 12 — Module Developer Experience, SDK & Testing Contracts** (potential ADR-025; requires maintainer confirmation). This is a proposed topic, not an accepted decision.
+Next action: **review the remaining Module Engine open decisions with the maintainer** before declaring Discovery 03 complete. Distinguish unresolved conceptual requirements from detailed specification/implementation choices, identify any remaining architectural questions and propose whether to address them now or in a later discovery/specification phase. Confirm the next topic or phase transition rather than assuming it. Do not close open decisions, defer unapproved requirements, assign another ADR, or declare the phase complete without the maintainer's decision.
 
-Proposed scope to discuss one architectural question at a time:
-- What shared SDK and developer-facing contracts should expose to Native, Declarative and Developer modules, and how should compatibility and capability restrictions be represented?
-- How should developers create, validate, test, debug and package modules safely, using isolated non-production environments and representative fictional fixtures rather than access to live business data?
-- How should local development, contract and compatibility testing, permission/scope negative tests, lifecycle and migration checks, UI integration and telemetry diagnostics relate to the established package review and release process?
-- What minimum developer workflow belongs in 1.0, and what tooling or automation should be deferred? Exact SDK language, CLI, runtime, test frameworks, package formats and implementation details remain open.
+ADR-025 establishes the conceptual 1.0 developer tooling baseline, including versioned public contracts, official SDK, basic CLI, isolated offline-capable local development and fictional fixtures, validation, testing, diagnostics, packaging and external tool/CI compatibility. SDK language, CLI, runtime, test frameworks, concrete reporting, support policies and exact release gates remain open. Examples and simulations are illustrative, not implementation specifications or executed tests.
 
-After this question, review the remaining Module Engine open decisions with the maintainer before declaring Discovery 03 complete. The roadmap's subsequent areas include Visual Module Builder, Integration Hub, workflows/automation, then detailed data/API/frontend/infrastructure/security specifications. Their scope, order within phases and decisions require separate confirmation. Do not invent ADRs or close questions in advance.
+The roadmap's subsequent areas include Visual Module Builder, Integration Hub, workflows/automation, then detailed data/API/frontend/infrastructure/security specifications. Their scope, order within phases and decisions require separate confirmation.
 
 New-chat checklist: read PROJECT_STATE.md, AGENTS.md, this workflow, ADR index and open decisions; identify the current question and relevant ADRs, then resume with the same Polish, practical, illustrated and decision-driven style. Use English for repository documentation. Exact previous conversation wording and prototype examples are not guaranteed to be preserved; approved ADRs are authoritative.
 

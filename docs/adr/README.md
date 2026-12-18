@@ -37,3 +37,5 @@ Accepted decisions are conceptual requirements, not evidence of implementation. 
 - [ADR-023: Module UI Integration, Navigation & Extension Points](0023-hybrid-governed-ui-architecture.md)
 
 - [ADR-024: Module Observability, Diagnostics & Operational Health](0024-hybrid-governed-observability.md)
+
+- [ADR-025: Module Developer Experience, SDK & Testing Contracts](0025-hybrid-governed-developer-experience.md)
