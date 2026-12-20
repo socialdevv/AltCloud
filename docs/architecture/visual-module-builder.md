@@ -1,6 +1,6 @@
 # Visual Module Builder
 
-Discovery 04. Read [ADR-026](../adr/0026-modular-governed-no-code-architecture.md) and [ADR-027](../adr/0027-governed-logical-entity-model.md) for the binding conceptual foundation; [Module Engine](module-engine.md) and ADR-013/015–025 remain normative.
+Discovery 04. Read [ADR-026](../adr/0026-modular-governed-no-code-architecture.md), [ADR-027](../adr/0027-governed-logical-entity-model.md) and [ADR-028](../adr/0028-governed-extensible-field-validation.md) for the binding conceptual foundation; [Module Engine](module-engine.md) and ADR-013/015–025 remain normative.
 
 ## Role and boundaries
 
@@ -22,8 +22,16 @@ ADR-027 establishes a shared logical entity model independent of forms/views and
 
 Keep each instance's business data logically independent under ADR-015/020. Distinguish module-owned entities from governed external references resolved through authorized compatible contracts and bindings with current authorization, capabilities, lifecycle and scope checks. No implicit global entity access, cross-instance sharing or insecure fallback. Forms, views, workflows and services reference the shared model without defining the underlying storage or granting authority. Apply central authorization and audit to all relevant operations.
 
-Model declarations belong to versioned module definitions. Draft edits/preview do not directly modify or delete production data. Validate and assess changes using governed release, migration, rollout and recovery processes; exact storage mapping, field/relationship semantics and migration mechanics remain open.
+Model declarations belong to versioned module definitions. Draft edits/preview do not directly modify or delete production data. Validate and assess changes using governed release, migration, rollout and recovery processes; exact storage mapping, detailed field/relationship semantics and migration mechanics remain open.
+
+## Governed Extensible Field & Validation Architecture
+
+ADR-028 establishes a shared versioned Field Type Registry and a conceptual 1.0 catalogue of 23 semantic field types (see ADR for the complete list). Stable field identity is separate from mutable labels. Compatible type contracts cover value semantics, applicable constraints, validation, supported operations and presentation metadata; semantic types need not map one-to-one to physical types.
+
+The logical model supports one-to-one, one-to-many, many-to-many, optional and self-relations, and association entities with business attributes. External references remain governed, not authority grants. Enforce cardinality, integrity and single/composite uniqueness within declared scope, including concurrent writes. Restrict dependent deletion by default; allow detachment only for eligible optional relationships and controlled cascade only under explicit policy, impact assessment, authorization, safeguards and audit.
+
+All write paths use authoritative server-side layered validation; UI feedback is not enforcement. Basic computed and conditional values use bounded, side-effect-free declarative evaluation with controlled authorized dependencies and cycle prevention. No arbitrary code or implicit clearing of hidden data. Advanced expressions, exact contracts, storage, field-level authorization and detailed UX remain open.
 
 ## Discovery scope
 
-The conceptual 1.0 authoring and logical entity model foundations are accepted. Definition schema, identifier formats/uniqueness, exact system metadata, entity limits, fields/relationships/validation, reference semantics, forms/views, expressions, collaboration, permissions, versioning/migrations, test and publication UX, integration/automation coverage and detailed 1.0 criteria remain OPEN. See [open decisions](../open-decisions.md). No implementation has started.
+The conceptual 1.0 authoring, logical entity model and governed field/validation foundations are accepted. Definition schema, identifier formats/uniqueness, exact system metadata, entity limits, detailed field/relationship/validation mechanisms, reference semantics, forms/views, expressions, collaboration, permissions, versioning/migrations, test and publication UX, integration/automation coverage and detailed 1.0 criteria remain OPEN. See [open decisions](../open-decisions.md). No implementation has started.

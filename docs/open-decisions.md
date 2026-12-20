@@ -36,9 +36,11 @@
 | Definition and template schemas, collaboration and authoring scope, exact authoring/permission/publication workflow, expression limits, binding/extension mechanics and detailed 1.0 feature/acceptance criteria | OPEN |
 | Visual Data Model & Entity Designer | ACCEPTED — governed logical entity model and visual data designer (ADR-027) |
 | Entity/record identifier formats, uniqueness, namespace and business identifiers, exact metadata, model schema/limits, external reference semantics, physical mapping, model evolution and detailed designer UX | OPEN |
-| Fields, Relationships & Validation | OPEN — proposed Discovery 04 question 3; conceptual field types, relationships, integrity and validation rules |
+| Fields, Relationships & Validation | ACCEPTED — governed extensible field and validation architecture (ADR-028); conceptual 1.0 semantic catalogue |
+| Field identifiers, type/value/constraint schemas, precision and representation, registry extension mechanisms and 1.0 provider scope, relationship/reference and deletion/recovery details, uniqueness concurrency mechanisms, validation diagnostics, expression/evaluation semantics, field-level authorization and physical mapping | OPEN |
+| Visual Form & View Builder | PROPOSED — Discovery 04 question 4; confirm before discussion |
 | Discovery documentation collaboration workflow | ACCEPTED — direct commits to main after decision approval; editorial corrections permitted (see discovery-workflow.md) |
-| Visual builder detailed scope, field types/relationships, form/view authoring, versioning/migrations, preview/testing, workflows and integrations | OPEN |
+| Visual builder detailed scope, detailed field/relationship mechanics, form/view authoring, versioning/migrations, preview/testing, workflows and integrations | OPEN |
 | Performance, availability, backup and compliance targets | OPEN |
 
 Status vocabulary: ACCEPTED (binding conceptual decision), PROPOSED (not approved), OPEN (requires decision), DEFERRED (explicitly postponed). No implementation should silently resolve an open security decision.

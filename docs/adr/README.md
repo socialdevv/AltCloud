@@ -43,3 +43,5 @@ Accepted decisions are conceptual requirements, not evidence of implementation. 
 - [ADR-026: Visual Module Builder — Product Role, Module Creation Model & Boundaries](0026-modular-governed-no-code-architecture.md)
 
 - [ADR-027: Visual Data Model & Entity Designer](0027-governed-logical-entity-model.md)
+
+- [ADR-028: Fields, Relationships & Validation](0028-governed-extensible-field-validation.md)

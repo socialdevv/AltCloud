@@ -62,3 +62,12 @@
 - Module-owned entity: entity whose records belong to the owning module instance's logical data boundary.
 - Governed external reference: declared reference to a resource exposed by an authorized compatible module/integration contract; not an access grant.
 - Entity Designer / Inspector: complementary visual graph and detailed authoring views of a shared logical entity model.
+
+- Field Type Registry: shared versioned catalogue of governed semantic field contracts (ADR-028).
+- Semantic field type: logical meaning and supported operations of a field, distinct from its physical representation.
+- Field identity: stable definition identity separate from mutable authoring names and labels.
+- Association entity: logical entity representing a relationship with its own business attributes.
+- Restrict / Detach / Controlled Cascade: governed dependent-record deletion behaviors, subject to integrity and authorization.
+- Layered validation: type, field, cross-field, entity and relationship checks, authoritative on the server.
+- Scoped uniqueness: single or composite constraint enforced in its declared scope, including concurrent writes.
+- Computed field: value derived using bounded, authorized, side-effect-free declarative evaluation.

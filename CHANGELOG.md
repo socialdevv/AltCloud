@@ -1,5 +1,10 @@
 # Documentation changelog
 
+## 0.1.15 — 2026-12-20
+- Added accepted ADR-028: governed extensible field and validation architecture, shared versioned field registry, 23 conceptual semantic field types, logical relationships and deletion safeguards, server-side layered validation, scoped uniqueness and bounded computed/conditional values.
+- Updated Visual Module Builder and related architecture, security principles, glossary, ADR index, roadmap and open decisions.
+- Proposed Discovery 04 question 4: Visual Form & View Builder. Physical mapping, precise type semantics, expression language and detailed security/technical contracts remain open. No implementation started.
+
 ## 0.1.14 — 2026-12-20
 - Added accepted ADR-027: governed logical entity model and visual data designer, stable identities, module-instance-owned data, governed external references and versioned model evolution.
 - Updated Visual Module Builder and related Module Engine architecture, overview, security principles, glossary, ADR index, roadmap and open decisions.
