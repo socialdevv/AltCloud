@@ -2,7 +2,7 @@
 
 Self-hosted, open-source intranet and enterprise operations platform.
 
-**Status:** Product discovery; no production implementation is claimed. Documentation baseline 0.1.11.
+**Status:** Product discovery; no production implementation is claimed. Documentation baseline 0.1.12.
 
 One installation serves one organization with independent project workspaces, shared identity, granular authorization, centralized auditing and extensible modules.
 
@@ -13,6 +13,7 @@ One installation serves one organization with independent project workspaces, sh
 - [Requirements](docs/product/requirements.md)
 - [Architecture](docs/architecture/overview.md)
 - [Architecture decisions](docs/adr/README.md)
+- [Discovery 03 — Module Engine final review](docs/discovery/module-engine-final-review.md)
 - [Open decisions](docs/open-decisions.md)
 - [Roadmap](ROADMAP.md)
 - [Agent instructions](AGENTS.md)

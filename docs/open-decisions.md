@@ -30,9 +30,14 @@
 | Telemetry contracts/backends, instrumentation and attribution, health states and gates, retention/sampling, quotas, alert/incident policies, external integrations, support bundle mechanics, recovery and operational UI | OPEN |
 | Module Developer Experience, SDK & Testing Contracts | ACCEPTED — hybrid governed developer experience and SDK architecture (ADR-025); conceptual 1.0 tooling baseline |
 | SDK language(s), API/package layout, CLI, local development/runtime isolation, test frameworks and fixtures, compatibility/support/deprecation policies, report schemas, CI integration, required release gates and evidence | OPEN |
-| Discovery 03 remaining-decision review and phase completion | OPEN — review with maintainer; no additional ADR or phase transition assumed |
+| Discovery 03 remaining-decision review and phase completion | ACCEPTED — Controlled Discovery Closure (conceptual only, 2026-12-20); see [Final Review](discovery/module-engine-final-review.md) |
+| Discovery 04 start and first topic | OPEN — proposed Visual Module Builder: Product Role, Module Creation Model & Boundaries |
 | Discovery documentation collaboration workflow | ACCEPTED — direct commits to main after decision approval; editorial corrections permitted (see discovery-workflow.md) |
 | Visual builder scope, workflows and integrations | OPEN |
 | Performance, availability, backup and compliance targets | OPEN |
 
 Status vocabulary: ACCEPTED (binding conceptual decision), PROPOSED (not approved), OPEN (requires decision), DEFERRED (explicitly postponed). No implementation should silently resolve an open security decision.
+
+## Follow-up workstreams
+
+See the [Discovery 03 final review](discovery/module-engine-final-review.md) for the accepted closure process and mapping of remaining issues to Runtime & Security, Module Technical Specification, Data Architecture, API & Communication, Configuration & Security/Data, Frontend & Design System, Infrastructure & Reliability, and Technical Specification & Release Engineering workstreams. The listed gates require decisions before implementation of affected mechanisms, not before further conceptual discovery. Critical cross-cutting topics include trust/isolation, controlled resource sharing, migration/recovery, revocation and privileged access. Every unresolved issue in this register remains OPEN; conceptual closure does not defer accepted 1.0 features or authorize implementation.

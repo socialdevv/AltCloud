@@ -1,6 +1,6 @@
 # Module Engine
 
-Read ADR-013 and ADR-015–025 for binding decisions.
+Read ADR-013 and ADR-015–025 for binding decisions. Discovery 03 is conceptually complete; see the [final review](../discovery/module-engine-final-review.md) for the remaining OPEN decisions, workstreams and dependency gates. This is not a completed technical specification or implementation approval.
 
 ## Module Lifecycle Management & Governance
 

@@ -1,5 +1,10 @@
 # Documentation changelog
 
+## 0.1.12 — 2026-12-20
+- Recorded accepted Controlled Discovery Closure (Option C) for Discovery 03 — Module Engine; conceptual milestone only, not a new ADR.
+- Added consolidated final review, remaining-decision workstreams and implementation dependency gates. All existing ADRs and accepted 1.0 requirements remain intact; unresolved requirements stay OPEN.
+- Updated roadmap, open decisions, discovery handoff, project state and architecture references. Proposed Discovery 04 — Visual Module Builder and first topic for maintainer confirmation. No implementation started.
+
 ## 0.1.11 — 2026-12-18
 - Added accepted ADR-025: hybrid governed developer experience and SDK architecture, isolated local development, testing contracts, compatibility and conceptual 1.0 tooling baseline.
 - Updated Module Engine, architecture overview, product scope, security principles, glossary, ADR index, roadmap and open decisions.
