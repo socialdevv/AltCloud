@@ -54,3 +54,11 @@
 - Draft definition: editable module authoring state, distinct from a published version and live module instances.
 - Module template: eligible reusable definition used as a starting point for authoring; not an authority grant.
 - Definition duplication: authorized creation of a separate definition without implicit copying of business data, permissions, secrets or integration authority.
+
+- Logical entity model: versioned declarative data model independent of presentation and physical persistence (ADR-027).
+- Entity Definition: declaration of a kind of business data within a module definition.
+- Entity Record: concrete business object in a governed module instance.
+- Entity identity / record identity: stable technical identity distinct from mutable display labels and business identifiers; exact formats and uniqueness semantics remain open.
+- Module-owned entity: entity whose records belong to the owning module instance's logical data boundary.
+- Governed external reference: declared reference to a resource exposed by an authorized compatible module/integration contract; not an access grant.
+- Entity Designer / Inspector: complementary visual graph and detailed authoring views of a shared logical entity model.

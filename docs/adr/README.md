@@ -41,3 +41,5 @@ Accepted decisions are conceptual requirements, not evidence of implementation. 
 - [ADR-025: Module Developer Experience, SDK & Testing Contracts](0025-hybrid-governed-developer-experience.md)
 
 - [ADR-026: Visual Module Builder — Product Role, Module Creation Model & Boundaries](0026-modular-governed-no-code-architecture.md)
+
+- [ADR-027: Visual Data Model & Entity Designer](0027-governed-logical-entity-model.md)

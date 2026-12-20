@@ -34,7 +34,9 @@
 | Discovery 04 start and first topic | ACCEPTED — ADR-026, modular governed no-code architecture |
 | Visual Module Builder role, creation model and boundaries | ACCEPTED — ADR-026 |
 | Definition and template schemas, collaboration and authoring scope, exact authoring/permission/publication workflow, expression limits, binding/extension mechanics and detailed 1.0 feature/acceptance criteria | OPEN |
-| Visual Data Model & Entity Designer | OPEN — proposed Discovery 04 question 2; conceptual data model and entity authoring |
+| Visual Data Model & Entity Designer | ACCEPTED — governed logical entity model and visual data designer (ADR-027) |
+| Entity/record identifier formats, uniqueness, namespace and business identifiers, exact metadata, model schema/limits, external reference semantics, physical mapping, model evolution and detailed designer UX | OPEN |
+| Fields, Relationships & Validation | OPEN — proposed Discovery 04 question 3; conceptual field types, relationships, integrity and validation rules |
 | Discovery documentation collaboration workflow | ACCEPTED — direct commits to main after decision approval; editorial corrections permitted (see discovery-workflow.md) |
 | Visual builder detailed scope, field types/relationships, form/view authoring, versioning/migrations, preview/testing, workflows and integrations | OPEN |
 | Performance, availability, backup and compliance targets | OPEN |

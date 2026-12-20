@@ -79,3 +79,5 @@ Developer-side validation and test reports inform but never replace package trus
 ## Declarative module authoring
 
 ADR-026 establishes Visual Module Builder as a first-class authoring module, not a second runtime. Resulting declarative definitions use the common module lifecycle, capabilities, storage, versioning, UI, configuration, audit and trust contracts. Separately govern authoring and use; draft edits and copied definitions never implicitly modify active instances or grant authority. See [Visual Module Builder](visual-module-builder.md) for the conceptual authoring model and remaining decisions.
+
+ADR-027 establishes a governed logical multi-entity model for Declarative Modules, with visual authoring independent of physical storage and UI. Data Engine governs concrete instance-owned records and stable identities, verified context, authorized reference resolution, and versioned model evolution. Do not treat logical entities as physical tables or draft edits as direct production changes. See [Visual Module Builder](visual-module-builder.md); field types, relationship semantics, storage mapping and migration details remain open.

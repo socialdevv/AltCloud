@@ -1,6 +1,6 @@
 # Visual Module Builder
 
-Discovery 04. Read [ADR-026](../adr/0026-modular-governed-no-code-architecture.md) for the binding conceptual foundation; [Module Engine](module-engine.md) and ADR-013/015–025 remain normative.
+Discovery 04. Read [ADR-026](../adr/0026-modular-governed-no-code-architecture.md) and [ADR-027](../adr/0027-governed-logical-entity-model.md) for the binding conceptual foundation; [Module Engine](module-engine.md) and ADR-013/015–025 remain normative.
 
 ## Role and boundaries
 
@@ -16,6 +16,14 @@ Keep draft definition distinct from organization installation/availability and c
 
 Separate permissions for authoring, editing, preview/testing, release preparation, review/approval, instance management and ordinary use. Authoring does not grant data access or capabilities; enforce server-side authorization, explicit denies, scope/bindings, lifecycle and central audit. Protect secrets and diagnostic data. No new privileged exception.
 
+## Governed Logical Entity Model & Visual Data Designer
+
+ADR-027 establishes a shared logical entity model independent of forms/views and physical storage. Visual graph and entity inspector author the same definition. A module can declare multiple entities subject to policy; distinguish entity definitions from concrete records stored in a governed instance. Use stable definition and record identity independent of authoring/display names and business identifiers. Platform-derived identity, scope and instance metadata must not be overridden by business field inputs; metadata is not a substitute for central audit.
+
+Keep each instance's business data logically independent under ADR-015/020. Distinguish module-owned entities from governed external references resolved through authorized compatible contracts and bindings with current authorization, capabilities, lifecycle and scope checks. No implicit global entity access, cross-instance sharing or insecure fallback. Forms, views, workflows and services reference the shared model without defining the underlying storage or granting authority. Apply central authorization and audit to all relevant operations.
+
+Model declarations belong to versioned module definitions. Draft edits/preview do not directly modify or delete production data. Validate and assess changes using governed release, migration, rollout and recovery processes; exact storage mapping, field/relationship semantics and migration mechanics remain open.
+
 ## Discovery scope
 
-The conceptual 1.0 authoring foundation is accepted. Definition schema, entity model, fields/relationships, forms/views, validation expressions, collaboration, permissions, versioning/migrations, test and publication UX, integration/automation coverage and detailed 1.0 criteria remain OPEN. See [open decisions](../open-decisions.md). No implementation has started.
+The conceptual 1.0 authoring and logical entity model foundations are accepted. Definition schema, identifier formats/uniqueness, exact system metadata, entity limits, fields/relationships/validation, reference semantics, forms/views, expressions, collaboration, permissions, versioning/migrations, test and publication UX, integration/automation coverage and detailed 1.0 criteria remain OPEN. See [open decisions](../open-decisions.md). No implementation has started.

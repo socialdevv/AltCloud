@@ -1,5 +1,10 @@
 # Documentation changelog
 
+## 0.1.14 — 2026-12-20
+- Added accepted ADR-027: governed logical entity model and visual data designer, stable identities, module-instance-owned data, governed external references and versioned model evolution.
+- Updated Visual Module Builder and related Module Engine architecture, overview, security principles, glossary, ADR index, roadmap and open decisions.
+- Proposed Discovery 04 question 3: Fields, Relationships & Validation. No physical schema, specific field types, relationship semantics or implementation selected. No implementation started.
+
 ## 0.1.13 — 2026-12-20
 - Started Discovery 04 and added accepted ADR-026: modular governed no-code architecture, visual authoring role and creation model, authoring/runtime separation, shared contracts and governed publication.
 - Added Visual Module Builder architecture document; updated related architecture, product scope, security principles, glossary, ADR index, roadmap and open decisions.
