@@ -1,5 +1,10 @@
 # Documentation changelog
 
+## 0.1.19 — 2026-12-20
+- Added accepted ADR-032: hybrid governed binding and extension architecture, visual contract/binding/mapping/extension authoring, instance resolution, typed mappings, governed references and integration contracts, compatibility and isolated testing.
+- Updated Visual Module Builder, Module Engine, architecture overview, security, glossary, product scope, ADR index and discovery state.
+- Proposed Discovery 04 question 8: Module Versioning, Schema Evolution & Migrations. Detailed schemas, resolution, migrations and integration/automation coverage remain open. No implementation started.
+
 ## 0.1.18 — 2026-12-20
 - Added accepted ADR-031: hybrid governed resource and permission architecture, granular controls, restricted contextual policies, permission authoring, protection of derived values, inspection and isolated preview.
 - Updated authorization, Module Engine, Visual Module Builder, security, glossary, product scope and discovery state; clarified the general-purpose product vision and fictional example policy.

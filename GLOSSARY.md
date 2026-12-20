@@ -93,3 +93,12 @@
 - Permission Inspector: protected explanation of effective resource authorization.
 - Access Preview: isolated fictional testing of access behavior without production data or impersonation.
 - Permission diff: version-to-version review of resource/operation identity, meaning and scope changes.
+
+- Binding Declaration: reusable versioned statement of a required or optional eligible contract (ADR-032).
+- Binding Resolution: approved mapping of a declaration to a verified compatible provider instance or integration in an installation context; not a runtime access grant.
+- Binding Designer: visual authoring of governed data, communication, integration and UI bindings.
+- Contract Designer: visual declaration of eligible public module contracts.
+- Mapping Editor: typed mapping of permitted data to contract parameters, with bounded governed transformations.
+- Extension Designer: visual declaration of eligible host extension points and compatible contributions using shared UI contracts.
+- Dependency & Binding Graph: protected view of declared dependencies, resolution and compatibility, not a substitute for authorization.
+- Required / Optional Binding: required dependency must be resolved compatibly before activation; optional missing dependency disables associated features.

@@ -51,3 +51,5 @@ Accepted decisions are conceptual requirements, not evidence of implementation. 
 - [ADR-030: Declarative Expressions & Business Rules](0030-hybrid-governed-expression-rule-architecture.md)
 
 - [ADR-031: Permissions & Resource Governance](0031-hybrid-governed-resource-permission-architecture.md)
+
+- [ADR-032: Module Bindings, Integrations & Extension Contracts](0032-hybrid-governed-binding-extension-architecture.md)

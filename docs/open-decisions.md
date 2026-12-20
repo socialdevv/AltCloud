@@ -44,7 +44,9 @@
 | Expression language, function contracts, limits, evaluation, persistence, extension and detailed error semantics | OPEN |
 | Permissions & Resource Governance | ACCEPTED — ADR-031; hybrid governed resource and permission architecture, including conceptual 1.0 entity/record/field-level authorization |
 | Resource/operation identifiers, registry schema, inheritance/moves, policy profile syntax/limits, authoritative context and team hierarchy, field operation applicability, policy/query enforcement, derived data protection, revocation/cache/propagation, permission diagnostics and migration details | OPEN |
-| Module Bindings, Integrations & Extension Contracts | PROPOSED — Discovery 04 question 7; confirm before discussion |
+| Module Bindings, Integrations & Extension Contracts | ACCEPTED — ADR-032; hybrid governed binding and extension architecture, conceptual 1.0 visual authoring and contract use/provision |
+| Binding/contract/mapping schemas, exact target-resolution and change mechanics, compatible transformations/adapters, reference/copy/synchronization and revocation semantics, partial availability, event and UI extension details, integration/automation coverage and binding test/UI criteria | OPEN |
+| Module Versioning, Schema Evolution & Migrations | PROPOSED — Discovery 04 question 8; confirm before discussion |
 | Discovery documentation collaboration workflow | ACCEPTED — direct commits to main after decision approval; editorial corrections permitted (see discovery-workflow.md) |
 | Visual builder detailed scope, detailed field/relationship mechanics, form/view technical authoring contracts, versioning/migrations, preview/testing, workflows and integrations | OPEN |
 | Performance, availability, backup and compliance targets | OPEN |
