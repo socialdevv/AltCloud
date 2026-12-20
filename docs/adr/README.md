@@ -45,3 +45,5 @@ Accepted decisions are conceptual requirements, not evidence of implementation. 
 - [ADR-027: Visual Data Model & Entity Designer](0027-governed-logical-entity-model.md)
 
 - [ADR-028: Fields, Relationships & Validation](0028-governed-extensible-field-validation.md)
+
+- [ADR-029: Visual Form & View Builder](0029-hybrid-governed-visual-ui-architecture.md)

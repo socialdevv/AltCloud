@@ -1,6 +1,6 @@
 # Visual Module Builder
 
-Discovery 04. Read [ADR-026](../adr/0026-modular-governed-no-code-architecture.md), [ADR-027](../adr/0027-governed-logical-entity-model.md) and [ADR-028](../adr/0028-governed-extensible-field-validation.md) for the binding conceptual foundation; [Module Engine](module-engine.md) and ADR-013/015–025 remain normative.
+Discovery 04. Read [ADR-026](../adr/0026-modular-governed-no-code-architecture.md), [ADR-027](../adr/0027-governed-logical-entity-model.md), [ADR-028](../adr/0028-governed-extensible-field-validation.md) and [ADR-029](../adr/0029-hybrid-governed-visual-ui-architecture.md) for the binding conceptual foundation; [Module Engine](module-engine.md) and ADR-013/015–025 remain normative.
 
 ## Role and boundaries
 
@@ -32,6 +32,16 @@ The logical model supports one-to-one, one-to-many, many-to-many, optional and s
 
 All write paths use authoritative server-side layered validation; UI feedback is not enforcement. Basic computed and conditional values use bounded, side-effect-free declarative evaluation with controlled authorized dependencies and cycle prevention. No arbitrary code or implicit clearing of hidden data. Advanced expressions, exact contracts, storage, field-level authorization and detailed UX remain open.
 
+## Hybrid Governed Visual UI Architecture
+
+ADR-029 establishes automatic generation and visual composition of entity-bound forms/views using one shared versioned declarative UI definition and existing platform renderer. Provide Visual Form Builder, Visual View Builder, basic Page Designer, structured responsive layout, drag-and-drop with keyboard alternative and responsive preview. Shared UI Component Registry complements the Module UI Registry and Field Type Registry; provide compatible presentation/editing support for the 23 semantic field types without weakening type constraints. Exact component contracts and external extensions remain open.
+
+Forms and views reference the same governed records by stable identities; multiple purpose-specific forms and views do not duplicate data. The conceptual 1.0 view catalogue is Table, Kanban, Calendar, List, Card/Gallery, Detail and basic Dashboard. Support compatible columns/filters/sort/grouping, form/detail bindings and declared actions where applicable. Named published views are versioned; personal preferences are separate and do not broaden authority. Compose module pages from compatible components and views; trusted shell controls remain platform-owned. Advanced BI and unrestricted pixel positioning are outside the accepted minimum; future scope is open.
+
+Provide conditional visibility/editability and presentation of conditional requirements from governed rules. UI does not replace validation or authorization; no implicit value clearing, arbitrary code or grant of access. Record and action requests, including Kanban movement and aggregates, use server-side authorization, scope, lifecycle, capabilities, validation, integrity and audit. Share compatible component/rendering/binding/validation contracts with Custom Forms, which focuses on data collection rather than whole-module authoring. Precise Custom Forms scope and expression/automation mechanics remain open.
+
+Version UI definitions with the module; validate incompatible/missing bindings and component/view/action declarations, and preview with isolated fictional fixtures. Draft edits never directly change deployed instances. Follow existing publication, package trust, rollout and test governance.
+
 ## Discovery scope
 
-The conceptual 1.0 authoring, logical entity model and governed field/validation foundations are accepted. Definition schema, identifier formats/uniqueness, exact system metadata, entity limits, detailed field/relationship/validation mechanisms, reference semantics, forms/views, expressions, collaboration, permissions, versioning/migrations, test and publication UX, integration/automation coverage and detailed 1.0 criteria remain OPEN. See [open decisions](../open-decisions.md). No implementation has started.
+The conceptual 1.0 authoring, logical entity model, governed field/validation and visual UI foundations are accepted (ADR-026–029). Definition schema, identifier formats/uniqueness, exact system metadata, entity limits, detailed field/relationship/validation mechanisms, reference semantics, detailed form/view/component and personalization contracts, expressions, collaboration, permissions, versioning/migrations, test and publication UX, integration/automation coverage and detailed 1.0 criteria remain OPEN. See [open decisions](../open-decisions.md). No implementation has started.

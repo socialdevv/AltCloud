@@ -1,5 +1,10 @@
 # Documentation changelog
 
+## 0.1.16 — 2026-12-20
+- Added accepted ADR-029: hybrid governed visual UI architecture, generated and customized declarative forms/views, shared component contracts, seven conceptual view types, basic page composition, named views/personal preferences, conditional presentation, compatible actions and shared form rendering.
+- Consolidated Discovery 04 questions 1–4 in Visual Module Builder architecture; updated product scope, related architecture, security principles, glossary, ADR index, roadmap and open decisions.
+- Proposed Discovery 04 question 5: Declarative Expressions & Business Rules. Technical UI schemas, component extension, expression semantics, field-level authorization and precise Custom Forms/automation coverage remain open. No implementation started.
+
 ## 0.1.15 — 2026-12-20
 - Added accepted ADR-028: governed extensible field and validation architecture, shared versioned field registry, 23 conceptual semantic field types, logical relationships and deletion safeguards, server-side layered validation, scoped uniqueness and bounded computed/conditional values.
 - Updated Visual Module Builder and related architecture, security principles, glossary, ADR index, roadmap and open decisions.

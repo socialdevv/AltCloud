@@ -71,3 +71,11 @@
 - Layered validation: type, field, cross-field, entity and relationship checks, authoritative on the server.
 - Scoped uniqueness: single or composite constraint enforced in its declared scope, including concurrent writes.
 - Computed field: value derived using bounded, authorized, side-effect-free declarative evaluation.
+
+- UI Component Registry: shared versioned logical catalogue of compatible declarative UI components and their contracts (ADR-029), complementary to the Module UI Registry and Field Type Registry.
+- Form Definition: versioned entity-bound presentation and interaction definition independent of storage.
+- View Definition: versioned presentation of governed records or aggregates with compatible bindings and actions.
+- Page Designer: visual composition of compatible views and components into module pages.
+- Published View: named view distributed within an approved module definition version.
+- Personal View Preference: user-specific presentation configuration separate from the published definition and authorization.
+- Conditional UI: governed visibility/editability or presentation of conditional requirements, distinct from server-side validation and authorization.
