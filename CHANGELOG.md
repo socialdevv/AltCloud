@@ -1,5 +1,10 @@
 # Documentation changelog
 
+## 0.1.13 — 2026-12-20
+- Started Discovery 04 and added accepted ADR-026: modular governed no-code architecture, visual authoring role and creation model, authoring/runtime separation, shared contracts and governed publication.
+- Added Visual Module Builder architecture document; updated related architecture, product scope, security principles, glossary, ADR index, roadmap and open decisions.
+- Proposed Discovery 04 question 2: Visual Data Model & Entity Designer. Detailed scope and technical mechanisms remain open. No implementation started.
+
 ## 0.1.12 — 2026-12-20
 - Recorded accepted Controlled Discovery Closure (Option C) for Discovery 03 — Module Engine; conceptual milestone only, not a new ADR.
 - Added consolidated final review, remaining-decision workstreams and implementation dependency gates. All existing ADRs and accepted 1.0 requirements remain intact; unresolved requirements stay OPEN.

@@ -49,3 +49,8 @@
 - Test harness: shared tooling for exercising module contracts and compatibility, distinguishing simulation from actual governed runtime tests.
 - Compatibility report: test observations for declared Core, SDK, module or public-contract versions; not a trust or authorization grant.
 - Release readiness: developer-side validation/test evidence for governed review, distinct from approval, package trust and runtime authorization.
+
+- Visual Module Builder: first-class visual authoring module for governed Declarative Modules, distinct from their runtime (ADR-026).
+- Draft definition: editable module authoring state, distinct from a published version and live module instances.
+- Module template: eligible reusable definition used as a starting point for authoring; not an authority grant.
+- Definition duplication: authorized creation of a separate definition without implicit copying of business data, permissions, secrets or integration authority.

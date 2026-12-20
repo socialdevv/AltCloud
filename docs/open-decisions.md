@@ -31,9 +31,12 @@
 | Module Developer Experience, SDK & Testing Contracts | ACCEPTED — hybrid governed developer experience and SDK architecture (ADR-025); conceptual 1.0 tooling baseline |
 | SDK language(s), API/package layout, CLI, local development/runtime isolation, test frameworks and fixtures, compatibility/support/deprecation policies, report schemas, CI integration, required release gates and evidence | OPEN |
 | Discovery 03 remaining-decision review and phase completion | ACCEPTED — Controlled Discovery Closure (conceptual only, 2026-12-20); see [Final Review](discovery/module-engine-final-review.md) |
-| Discovery 04 start and first topic | OPEN — proposed Visual Module Builder: Product Role, Module Creation Model & Boundaries |
+| Discovery 04 start and first topic | ACCEPTED — ADR-026, modular governed no-code architecture |
+| Visual Module Builder role, creation model and boundaries | ACCEPTED — ADR-026 |
+| Definition and template schemas, collaboration and authoring scope, exact authoring/permission/publication workflow, expression limits, binding/extension mechanics and detailed 1.0 feature/acceptance criteria | OPEN |
+| Visual Data Model & Entity Designer | OPEN — proposed Discovery 04 question 2; conceptual data model and entity authoring |
 | Discovery documentation collaboration workflow | ACCEPTED — direct commits to main after decision approval; editorial corrections permitted (see discovery-workflow.md) |
-| Visual builder scope, workflows and integrations | OPEN |
+| Visual builder detailed scope, field types/relationships, form/view authoring, versioning/migrations, preview/testing, workflows and integrations | OPEN |
 | Performance, availability, backup and compliance targets | OPEN |
 
 Status vocabulary: ACCEPTED (binding conceptual decision), PROPOSED (not approved), OPEN (requires decision), DEFERRED (explicitly postponed). No implementation should silently resolve an open security decision.

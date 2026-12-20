@@ -14,6 +14,8 @@ Planned 1.0 modules (depth and acceptance criteria remain OPEN):
 | Custom Forms | Configurable data collection |
 | Ticketing | Requests and issue handling |
 | Asset Management | Asset tracking |
-| Visual Module Builder | No-code custom modules |
+| Visual Module Builder | Governed no-code authoring of first-class Declarative Modules (ADR-026); detailed scope open |
 
 Integration Hub with adapters and custom integrations is a product requirement. ADR-025 establishes the conceptual 1.0 developer SDK and tooling baseline; concrete tooling specifications remain open. Advanced automation remains an intended direction with precise 1.0 scope open. Do not interpret the module list as detailed functional specifications.
+
+Visual Module Builder's conceptual 1.0 authoring foundation is accepted in ADR-026; precise features and acceptance criteria, including shared forms, automation and integration coverage, remain under discovery.
