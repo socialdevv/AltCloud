@@ -49,3 +49,5 @@ Accepted decisions are conceptual requirements, not evidence of implementation. 
 - [ADR-029: Visual Form & View Builder](0029-hybrid-governed-visual-ui-architecture.md)
 
 - [ADR-030: Declarative Expressions & Business Rules](0030-hybrid-governed-expression-rule-architecture.md)
+
+- [ADR-031: Permissions & Resource Governance](0031-hybrid-governed-resource-permission-architecture.md)

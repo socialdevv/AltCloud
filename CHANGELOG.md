@@ -1,5 +1,10 @@
 # Documentation changelog
 
+## 0.1.18 — 2026-12-20
+- Added accepted ADR-031: hybrid governed resource and permission architecture, granular controls, restricted contextual policies, permission authoring, protection of derived values, inspection and isolated preview.
+- Updated authorization, Module Engine, Visual Module Builder, security, glossary, product scope and discovery state; clarified the general-purpose product vision and fictional example policy.
+- Proposed Discovery 04 question 7: Module Bindings, Integrations & Extension Contracts. Policy syntax, filtering, revocation and other technical contracts remain open. No implementation started.
+
 ## 0.1.17 — 2026-12-20
 - Added accepted ADR-030: hybrid governed expression and rule architecture, shared visual/text authoring, function registry, bounded evaluation, dependency analysis and isolated testing.
 - Updated architecture, security, glossary, product scope and discovery state. Proposed question 6: Permissions & Resource Governance. No implementation started.

@@ -37,12 +37,14 @@
 | Visual Data Model & Entity Designer | ACCEPTED — governed logical entity model and visual data designer (ADR-027) |
 | Entity/record identifier formats, uniqueness, namespace and business identifiers, exact metadata, model schema/limits, external reference semantics, physical mapping, model evolution and detailed designer UX | OPEN |
 | Fields, Relationships & Validation | ACCEPTED — governed extensible field and validation architecture (ADR-028); conceptual 1.0 semantic catalogue |
-| Field identifiers, type/value/constraint schemas, precision and representation, registry extension mechanisms and 1.0 provider scope, relationship/reference and deletion/recovery details, uniqueness concurrency mechanisms, validation diagnostics, expression/evaluation semantics, field-level authorization and physical mapping | OPEN |
+| Field identifiers, type/value/constraint schemas, precision and representation, registry extension mechanisms and 1.0 provider scope, relationship/reference and deletion/recovery details, uniqueness concurrency mechanisms, validation diagnostics, expression/evaluation semantics, detailed field-level authorization mechanisms and physical mapping | OPEN |
 | Visual Form & View Builder | ACCEPTED — hybrid governed visual UI architecture (ADR-029); conceptual 1.0 generated/customized forms and views, seven view types, shared UI components, page composition and declarative actions |
 | UI definition and component schema, registry/extension/provider mechanics, per-view and action/query binding contracts, layout/responsive rules, personalization persistence/sharing, conditional UI diagnostics, detailed Custom Forms scope and measurable UX criteria | OPEN |
 | Declarative Expressions & Business Rules | ACCEPTED — ADR-030; hybrid governed expression and rule architecture |
 | Expression language, function contracts, limits, evaluation, persistence, extension and detailed error semantics | OPEN |
-| Permissions & Resource Governance | PROPOSED — Discovery 04 question 6; confirm before discussion |
+| Permissions & Resource Governance | ACCEPTED — ADR-031; hybrid governed resource and permission architecture, including conceptual 1.0 entity/record/field-level authorization |
+| Resource/operation identifiers, registry schema, inheritance/moves, policy profile syntax/limits, authoritative context and team hierarchy, field operation applicability, policy/query enforcement, derived data protection, revocation/cache/propagation, permission diagnostics and migration details | OPEN |
+| Module Bindings, Integrations & Extension Contracts | PROPOSED — Discovery 04 question 7; confirm before discussion |
 | Discovery documentation collaboration workflow | ACCEPTED — direct commits to main after decision approval; editorial corrections permitted (see discovery-workflow.md) |
 | Visual builder detailed scope, detailed field/relationship mechanics, form/view technical authoring contracts, versioning/migrations, preview/testing, workflows and integrations | OPEN |
 | Performance, availability, backup and compliance targets | OPEN |

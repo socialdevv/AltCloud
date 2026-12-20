@@ -84,3 +84,12 @@
 - Expression Function Registry: versioned catalogue of typed function contracts and permitted contexts.
 - Evaluation Context: authorized purpose-specific inputs to expression evaluation.
 - Expression Playground: isolated fixture-based expression testing and diagnostics.
+
+- Resource & Permission Registry: shared logical catalogue of stable governed resources and operations integrated with the central Authorization Engine (ADR-031); declarations are not grants.
+- Custom Business Permission: declared operation for a named business action, distinct from permission to perform its underlying effects.
+- Security Policy Profile: restricted contextual policy evaluation that narrows applicable grants and fails closed, distinct from business rules.
+- Permission Designer: visual declaration of resources, operations and proposed restrictions/templates, not independent grant administration.
+- Role template: suggested permissions for authorized administrator review and mapping, not an automatic role or grant.
+- Permission Inspector: protected explanation of effective resource authorization.
+- Access Preview: isolated fictional testing of access behavior without production data or impersonation.
+- Permission diff: version-to-version review of resource/operation identity, meaning and scope changes.

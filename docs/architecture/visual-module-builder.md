@@ -1,12 +1,12 @@
 # Visual Module Builder
 
-Discovery 04. Read [ADR-026](../adr/0026-modular-governed-no-code-architecture.md), [ADR-027](../adr/0027-governed-logical-entity-model.md), [ADR-028](../adr/0028-governed-extensible-field-validation.md) and [ADR-029](../adr/0029-hybrid-governed-visual-ui-architecture.md) for the binding conceptual foundation; [Module Engine](module-engine.md) and ADR-013/015–025 remain normative.
+Discovery 04. Read [ADR-026](../adr/0026-modular-governed-no-code-architecture.md), [ADR-027](../adr/0027-governed-logical-entity-model.md), [ADR-028](../adr/0028-governed-extensible-field-validation.md), [ADR-029](../adr/0029-hybrid-governed-visual-ui-architecture.md), [ADR-030](../adr/0030-hybrid-governed-expression-rule-architecture.md) and [ADR-031](../adr/0031-hybrid-governed-resource-permission-architecture.md) for the binding conceptual foundation; [Module Engine](module-engine.md) and ADR-013/015–025 remain normative.
 
 ## Role and boundaries
 
 Visual Module Builder is an independently activatable first-class business module for visually creating and assembling first-class Declarative Modules. It is an authoring surface, not a second runtime. Deployed definitions use the mandatory Module Engine and shared contracts; disabling authoring or removing author permissions does not itself deactivate or revoke permitted use of published instances, subject to actual dependencies, lifecycle, scope and policy.
 
-The Builder focuses on assembling business modules with data models, views, forms, settings and permitted bindings. Custom Forms focuses on forms/data collection; Automation Engine on governed rules/workflows; Integration Hub on governed external integration. Reuse shared mechanisms/contracts; no competing authorization, data, form, workflow or integration engines. Exact product boundaries, technical ownership and 1.0 feature coverage require separate decisions. Declarative modules execute no arbitrary user code; restricted expressions remain open. Developer Modules can provide separately governed compatible contracts or contributions.
+The Builder focuses on assembling business modules with data models, views, forms, settings and permitted bindings. Custom Forms focuses on forms/data collection; Automation Engine on governed rules/workflows; Integration Hub on governed external integration. Reuse shared mechanisms/contracts; no competing authorization, data, form, workflow or integration engines. Exact product boundaries, technical ownership and 1.0 feature coverage require separate decisions. Declarative modules execute no arbitrary user code; restricted expressions follow ADR-030; detailed mechanisms remain open. Developer Modules can provide separately governed compatible contracts or contributions.
 
 ## Definition and authoring flow
 
@@ -30,7 +30,7 @@ ADR-028 establishes a shared versioned Field Type Registry and a conceptual 1.0 
 
 The logical model supports one-to-one, one-to-many, many-to-many, optional and self-relations, and association entities with business attributes. External references remain governed, not authority grants. Enforce cardinality, integrity and single/composite uniqueness within declared scope, including concurrent writes. Restrict dependent deletion by default; allow detachment only for eligible optional relationships and controlled cascade only under explicit policy, impact assessment, authorization, safeguards and audit.
 
-All write paths use authoritative server-side layered validation; UI feedback is not enforcement. Basic computed and conditional values use bounded, side-effect-free declarative evaluation with controlled authorized dependencies and cycle prevention. No arbitrary code or implicit clearing of hidden data. Advanced expressions, exact contracts, storage, field-level authorization and detailed UX remain open.
+All write paths use authoritative server-side layered validation; UI feedback is not enforcement. Basic computed and conditional values use bounded, side-effect-free declarative evaluation with controlled authorized dependencies and cycle prevention. No arbitrary code or implicit clearing of hidden data. Exact expression contracts, storage, field-level enforcement mechanics and detailed UX remain open (ADR-030/031).
 
 ## Hybrid Governed Visual UI Architecture
 
@@ -42,8 +42,18 @@ Provide conditional visibility/editability and presentation of conditional requi
 
 Version UI definitions with the module; validate incompatible/missing bindings and component/view/action declarations, and preview with isolated fictional fixtures. Draft edits never directly change deployed instances. Follow existing publication, package trust, rollout and test governance.
 
-## Discovery scope
-
-The conceptual 1.0 authoring, logical entity model, governed field/validation and visual UI foundations are accepted (ADR-026–029). Definition schema, identifier formats/uniqueness, exact system metadata, entity limits, detailed field/relationship/validation mechanisms, reference semantics, detailed form/view/component and personalization contracts, expressions, collaboration, permissions, versioning/migrations, test and publication UX, integration/automation coverage and detailed 1.0 criteria remain OPEN. See [open decisions](../open-decisions.md). No implementation has started.
+## Hybrid Governed Expression & Rule Architecture
 
 ADR-030 establishes a shared versioned Expression Engine, visual and textual authoring over a common expression model, governed function registry, typed bounded side-effect-free evaluation, authorized contexts and dependencies, cycle detection, safe failure behavior and isolated expression testing. Automation actions remain separately governed; exact language, function signatures, limits and persistence remain open.
+
+## Hybrid Governed Resource & Permission Architecture
+
+ADR-031 establishes a shared logical Resource & Permission Registry and central authorization across module types, stable resource/operation identities, entity/record/field-level controls, custom business permissions, restrictive contextual policies, separated authoring and grant authority, non-granting role templates, protected derived outputs, permission inspection and isolated preview. Exact policy, query enforcement, revocation and migration mechanics remain open.
+
+Permission Designer supports stable resource/operation declarations, scoped policy proposals, role templates and Access Preview. Grant administration and release approval are separate centrally governed authorities; templates never automatically create roles or grant access. Authoring and preview use isolated fictional contexts without live data or impersonation. Effective permission explanations from the central Authorization Engine must redact restricted information.
+
+Current runtime authorization applies to entities, records, fields (independent read/write), forms, views, pages, actions and configuration as applicable. UI visibility, business rules and validation cannot confer access. Restricted Security Policy Profile conditions can narrow an applicable grant only; failure denies access. Custom business actions require separate authorization of underlying operations. Protect computed, aggregate and other derived outputs and contributing protected inputs. Definitions and contract changes follow governed releases and permission impact review; ordinary authorized grant changes remain separate from publication.
+
+## Discovery scope
+
+The conceptual 1.0 authoring, logical entity, field/validation, visual UI, expression and permission foundations are accepted (ADR-026–031). Definition schema, identifier formats/uniqueness, exact system metadata, entity limits, detailed field/relationship/validation mechanisms, reference semantics, form/view/component and personalization contracts, expression and permission enforcement mechanics, collaboration, versioning/migrations, test and publication UX, integration/automation coverage and detailed 1.0 criteria remain OPEN. See [open decisions](../open-decisions.md). No implementation has started.
