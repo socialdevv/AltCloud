@@ -47,3 +47,5 @@ Accepted decisions are conceptual requirements, not evidence of implementation. 
 - [ADR-028: Fields, Relationships & Validation](0028-governed-extensible-field-validation.md)
 
 - [ADR-029: Visual Form & View Builder](0029-hybrid-governed-visual-ui-architecture.md)
+
+- [ADR-030: Declarative Expressions & Business Rules](0030-hybrid-governed-expression-rule-architecture.md)

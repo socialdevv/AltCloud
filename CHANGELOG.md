@@ -1,5 +1,9 @@
 # Documentation changelog
 
+## 0.1.17 — 2026-12-20
+- Added accepted ADR-030: hybrid governed expression and rule architecture, shared visual/text authoring, function registry, bounded evaluation, dependency analysis and isolated testing.
+- Updated architecture, security, glossary, product scope and discovery state. Proposed question 6: Permissions & Resource Governance. No implementation started.
+
 ## 0.1.16 — 2026-12-20
 - Added accepted ADR-029: hybrid governed visual UI architecture, generated and customized declarative forms/views, shared component contracts, seven conceptual view types, basic page composition, named views/personal preferences, conditional presentation, compatible actions and shared form rendering.
 - Consolidated Discovery 04 questions 1–4 in Visual Module Builder architecture; updated product scope, related architecture, security principles, glossary, ADR index, roadmap and open decisions.

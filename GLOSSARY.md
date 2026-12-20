@@ -79,3 +79,8 @@
 - Published View: named view distributed within an approved module definition version.
 - Personal View Preference: user-specific presentation configuration separate from the published definition and authorization.
 - Conditional UI: governed visibility/editability or presentation of conditional requirements, distinct from server-side validation and authorization.
+
+- Expression Engine: shared governed evaluator of bounded side-effect-free declarative expressions (ADR-030).
+- Expression Function Registry: versioned catalogue of typed function contracts and permitted contexts.
+- Evaluation Context: authorized purpose-specific inputs to expression evaluation.
+- Expression Playground: isolated fixture-based expression testing and diagnostics.

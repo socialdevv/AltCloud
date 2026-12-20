@@ -45,3 +45,5 @@ Version UI definitions with the module; validate incompatible/missing bindings a
 ## Discovery scope
 
 The conceptual 1.0 authoring, logical entity model, governed field/validation and visual UI foundations are accepted (ADR-026–029). Definition schema, identifier formats/uniqueness, exact system metadata, entity limits, detailed field/relationship/validation mechanisms, reference semantics, detailed form/view/component and personalization contracts, expressions, collaboration, permissions, versioning/migrations, test and publication UX, integration/automation coverage and detailed 1.0 criteria remain OPEN. See [open decisions](../open-decisions.md). No implementation has started.
+
+ADR-030 establishes a shared versioned Expression Engine, visual and textual authoring over a common expression model, governed function registry, typed bounded side-effect-free evaluation, authorized contexts and dependencies, cycle detection, safe failure behavior and isolated expression testing. Automation actions remain separately governed; exact language, function signatures, limits and persistence remain open.
