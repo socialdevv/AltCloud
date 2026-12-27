@@ -46,7 +46,9 @@
 | Resource/operation identifiers, registry schema, inheritance/moves, policy profile syntax/limits, authoritative context and team hierarchy, field operation applicability, policy/query enforcement, derived data protection, revocation/cache/propagation, permission diagnostics and migration details | OPEN |
 | Module Bindings, Integrations & Extension Contracts | ACCEPTED — ADR-032; hybrid governed binding and extension architecture, conceptual 1.0 visual authoring and contract use/provision |
 | Binding/contract/mapping schemas, exact target-resolution and change mechanics, compatible transformations/adapters, reference/copy/synchronization and revocation semantics, partial availability, event and UI extension details, integration/automation coverage and binding test/UI criteria | OPEN |
-| Module Versioning, Schema Evolution & Migrations | PROPOSED — Discovery 04 question 8; confirm before discussion |
+| Module Versioning, Schema Evolution & Migrations | ACCEPTED — ADR-033; hybrid governed schema evolution and migration architecture, conceptual 1.0 visual authoring and controlled execution |
+| Migration plan and schema formats, supported operations/conversions, change classification and impact coverage, version paths, transaction/batch/concurrency/retry mechanics, retirement/retention/purge, backup/recovery, config/permission/binding migration details and measurable criteria | OPEN |
+| Module Preview, Testing & Validation | PROPOSED — Discovery 04 question 9; confirm before discussion |
 | Discovery documentation collaboration workflow | ACCEPTED — direct commits to main after decision approval; editorial corrections permitted (see discovery-workflow.md) |
 | Visual builder detailed scope, detailed field/relationship mechanics, form/view technical authoring contracts, versioning/migrations, preview/testing, workflows and integrations | OPEN |
 | Performance, availability, backup and compliance targets | OPEN |

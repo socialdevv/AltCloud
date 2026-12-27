@@ -53,3 +53,5 @@ Accepted decisions are conceptual requirements, not evidence of implementation. 
 - [ADR-031: Permissions & Resource Governance](0031-hybrid-governed-resource-permission-architecture.md)
 
 - [ADR-032: Module Bindings, Integrations & Extension Contracts](0032-hybrid-governed-binding-extension-architecture.md)
+
+- [ADR-033: Module Versioning, Schema Evolution & Migrations](0033-hybrid-governed-schema-evolution-migration-architecture.md)

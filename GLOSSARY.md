@@ -102,3 +102,17 @@
 - Extension Designer: visual declaration of eligible host extension points and compatible contributions using shared UI contracts.
 - Dependency & Binding Graph: protected view of declared dependencies, resolution and compatibility, not a substitute for authorization.
 - Required / Optional Binding: required dependency must be resolved compatibly before activation; optional missing dependency disables associated features.
+
+- Draft Revision: editable revision of a module definition, distinct from an immutable published version (ADR-033).
+- Schema Version: version of the logical data contract, distinct from module and public-contract versions.
+- Instance Version: actual module version used by a governed instance.
+- Version Manager: visual history, comparison and version-authoring surface.
+- Schema Diff: comparison of versioned declarations using stable identities and semantics.
+- Impact Analyzer: permission-filtered assessment of known affected dependencies and change risks.
+- Migration Designer: visual declaration of versioned typed migration plans, not an execution authority.
+- Migration Plan: governed declaration of transformations and conditions between applicable definition versions.
+- Isolated Dry Run: non-production migration trial with fictional fixtures.
+- Instance Preflight: separately authorized non-mutating assessment of actual target instance readiness.
+- Retirement: controlled removal from an active definition without implicit physical purge.
+- Migration Monitor: protected progress, diagnostics and history for governed migration execution.
+- Forward Recovery: controlled completion or corrective evolution rather than reversal of a failed update.

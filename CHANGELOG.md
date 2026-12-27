@@ -1,5 +1,10 @@
 # Documentation changelog
 
+## 0.1.20 — 2026-12-27
+- Added accepted ADR-033: hybrid governed schema evolution and migration architecture, version history, diff/impact analysis, typed migration authoring, controlled retirement, fictional dry run, authorized preflight, independent instance rollout and recovery.
+- Consolidated Discovery 04 questions 5–8 in the Visual Module Builder architecture; updated Module Engine, overview, security, glossary, product scope, ADR index and discovery state.
+- Proposed Discovery 04 question 9: Module Preview, Testing & Validation. Detailed storage, execution, recovery and testing mechanisms remain open. No implementation started.
+
 ## 0.1.19 — 2026-12-20
 - Added accepted ADR-032: hybrid governed binding and extension architecture, visual contract/binding/mapping/extension authoring, instance resolution, typed mappings, governed references and integration contracts, compatibility and isolated testing.
 - Updated Visual Module Builder, Module Engine, architecture overview, security, glossary, product scope, ADR index and discovery state.
